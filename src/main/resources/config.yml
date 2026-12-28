@@ -1,0 +1,4888 @@
+# Wielkosc torby kangura i milosnej torby w rzedach po 9 slotow (1-6)
+bagRows: 2
+# Skorka Zlotej Czaszki - pobierana automatycznie przez SkinsRestorer przy pierwszym /ms-gui
+goldenSkullSource: 'https://www.minecraftskins.com/uploads/skins/2025/04/22/elegant-golden-skeleton-23217340.png?v938'
+##
+## Galaxycode-og-minestar-items (Plugin-Config) ##
+##
+
+# Skonfiguruj wyswietlanie sie actionbara:
+actionbar: true
+
+# Skonfiguruj menu edytora itemków:
+dropMenu:
+  title: '&6&lDrop z {name}'
+  rows: 6
+  items:
+  - slot: 0
+    itemStack:
+      material: ORANGE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 8
+    itemStack:
+      material: ORANGE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 45
+    itemStack:
+      material: ORANGE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 53
+    itemStack:
+      material: ORANGE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 1
+    itemStack:
+      material: YELLOW_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 7
+    itemStack:
+      material: YELLOW_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 9
+    itemStack:
+      material: YELLOW_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 17
+    itemStack:
+      material: YELLOW_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 36
+    itemStack:
+      material: YELLOW_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 44
+    itemStack:
+      material: YELLOW_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 46
+    itemStack:
+      material: YELLOW_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 52
+    itemStack:
+      material: YELLOW_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 2
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 3
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 5
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 6
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 18
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 26
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 27
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 35
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 47
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 48
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 50
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+  - slot: 51
+    itemStack:
+      material: WHITE_STAINED_GLASS_PANE
+      item-meta: {}
+    customModelData: 1001
+# Skonfiguruj dodatkowy opis:
+additionalLore:
+- ''
+- ' &8» &7Szansa: &f{chance}%'
+
+# Skonfiguruj ignorowane sloty:
+dropIgnoredSlots:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 17
+- 18
+- 26
+- 27
+- 35
+- 36
+- 44
+- 45
+- 46
+- 47
+- 48
+- 49
+- 50
+- 51
+- 52
+- 53
+
+# Skonfiguruj menu edytora itemków:
+itemsCreatorMenu:
+  title: '&8Edytuj przedmioty'
+  rows: 6
+  items:
+  - slot: 48
+    itemStack:
+      legacy: true
+      v: 4189
+      type: BARRIER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&cPowrót"]}'
+    customModelData: 1001
+  - slot: 51
+    itemStack:
+      legacy: true
+      v: 4189
+      type: COMPARATOR
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":["&6Specjalne ustawienia"]}'
+        lore:
+        - '{"text":"","extra":[" &8» &7Tutaj edytujesz specjalne ustawienia!"]}'
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby edytować ustawienia!"]}'
+        blockMaterial: COMPARATOR
+    customModelData: 1001
+# Skonfiguruj przycisk poprzedniej strony:
+itemsCreatorPreviousPage:
+  slot: 47
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cPoprzednia strona"]}'
+  customModelData: 1001
+# Skonfiguruj przycisk następniej strony:
+itemsCreatorNextPage:
+  slot: 49
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cNastępna strona"]}'
+  customModelData: 1001
+# Skonfiguruj item opisu:
+itemsCreatorPresenter:
+  legacy: true
+  v: 4189
+  type: PAPER
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"","extra":["&6Wybierz przedmiot"]}'
+    lore:
+    - '{"text":"","extra":[" &8» &7Nazwa: &f{name}"]}'
+    - '""'
+    - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby edytować przedmiot!"]}'
+
+# Skonfiguruj slot pod którym znajduje się przycisk powrotu:
+itemsCreatorReturnSlot: 48
+
+# Skonfiguruj slot pod którym znajduje się przycisk powrotu:
+itemsCreatorSettingsSlot: 51
+
+# Skonfiguruj ignorowane sloty:
+itemsCreatorIgnoredSlots:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 17
+- 18
+- 26
+- 27
+- 35
+- 36
+- 44
+- 45
+- 46
+- 47
+- 48
+- 49
+- 50
+- 51
+- 52
+- 53
+
+# Skonfiguruj menu edytora itemków:
+itemEditorMenu:
+  title: '&8Edytuj przedmiot'
+  rows: 3
+  items:
+  - slot: 10
+    itemStack:
+      legacy: true
+      v: 4189
+      type: OAK_SIGN
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":["&6Edytuj nazwę itemu"]}'
+        lore:
+        - '{"text":"","extra":[" &8» &7Obecna nazwa: &f{name}"]}'
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby edytować nazwę!"]}'
+        blockMaterial: OAK_SIGN
+    customModelData: 1001
+  - slot: 11
+    itemStack:
+      legacy: true
+      v: 4189
+      type: WRITABLE_BOOK
+      meta:
+        ==: ItemMeta
+        meta-type: BOOK
+        display-name: '{"text":"","extra":["&6Edytuj opis itemu"]}'
+        lore:
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby edytować opis!"]}'
+    customModelData: 1001
+  - slot: 12
+    itemStack:
+      legacy: true
+      v: 4189
+      type: COMMAND_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":["&6Edytuj typ itemu"]}'
+        lore:
+        - '{"text":"","extra":[" &8» &7Obecna typ: &f{type}"]}'
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby edytować typ!"]}'
+        blockMaterial: COMMAND_BLOCK
+    customModelData: 1001
+  - slot: 13
+    itemStack:
+      legacy: true
+      v: 4189
+      type: PAPER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&6Edytuj custom model data"]}'
+        lore:
+        - '{"text":"","extra":[" &8» &7Obecna CMD: &f{cmd}"]}'
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby edytować cmd!"]}'
+    customModelData: 1001
+  - slot: 14
+    itemStack:
+      legacy: true
+      v: 4189
+      type: STRUCTURE_VOID
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&6Edytuj zablokowane regiony"]}'
+        lore:
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby edytować regiony!"]}'
+    customModelData: 1001
+  - slot: 16
+    itemStack:
+      legacy: true
+      v: 4189
+      type: LIME_DYE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&aPotwierdź zmiany"]}'
+        lore:
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby potwierdzić!"]}'
+    customModelData: 1001
+# Skonfiguruj slot pod którym znajduje się przycisk edytacji nazwy:
+itemEditorNameSlot: 10
+
+# Skonfiguruj slot pod którym znajduje się przycisk edytacji opisu:
+itemEditorLoreSlot: 11
+
+# Skonfiguruj slot pod którym znajduje się przycisk edytacji typu:
+itemEditorTypeSlot: 12
+
+# Skonfiguruj slot pod którym znajduje się przycisk edytacji cmd:
+itemEditorCmdSlot: 13
+
+# Skonfiguruj slot pod którym znajduje się przycisk edytacji regionu:
+itemEditorRegionSlot: 14
+
+# Skonfiguruj slot pod którym znajduje się przycisk potwierdzenia:
+itemEditorConfirmSlot: 16
+
+# Skonfiguruj menu edytora itemków:
+itemsTypeEditorMenu:
+  title: '&8Wybierz typ'
+  rows: 6
+  items:
+  - slot: 49
+    itemStack:
+      legacy: true
+      v: 4189
+      type: BARRIER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&cPowrót"]}'
+    customModelData: 1001
+# Skonfiguruj przycisk poprzedniej strony:
+itemsTypeEditorPreviousPage:
+  slot: 48
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cPoprzednia strona"]}'
+  customModelData: 1001
+# Skonfiguruj przycisk następniej strony:
+itemsTypeEditorNextPage:
+  slot: 50
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cNastępna strona"]}'
+  customModelData: 1001
+# Skonfiguruj item opisu:
+itemsTypeEditorPresenter:
+  legacy: true
+  v: 4189
+  type: PAPER
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    lore:
+    - '{"text":"","extra":[" &8» &7Typ: &f{type}"]}'
+    - '""'
+    - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby wybrać typ!"]}'
+
+# Skonfiguruj slot pod którym znajduje się przycisk powrotu:
+itemsTypeEditorReturnSlot: 49
+
+# Skonfiguruj ignorowane sloty:
+itemsTypeEditorIgnoredSlots:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 17
+- 18
+- 26
+- 27
+- 35
+- 36
+- 44
+- 45
+- 46
+- 47
+- 48
+- 49
+- 50
+- 51
+- 52
+- 53
+
+# Skonfiguruj menu kreatora kostiumów (przedmiot):
+itemsLoreEditorMenu:
+  title: '&8Edytuj opis'
+  rows: 6
+  items:
+  - slot: 48
+    itemStack:
+      legacy: true
+      v: 4189
+      type: BARRIER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&cPowrót"]}'
+    customModelData: 1001
+  - slot: 51
+    itemStack:
+      legacy: true
+      v: 4189
+      type: LIME_DYE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&6Stwórz nową linię"]}'
+        lore:
+        - '{"text":"","extra":[" &8» &7Tutaj dodasz nową linię do opisu!"]}'
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby stworzyć linię!"]}'
+    customModelData: 1001
+# Skonfiguruj przycisk poprzedniej strony:
+itemsLoreEditorPreviousPage:
+  slot: 47
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cPoprzednia strona"]}'
+  customModelData: 1001
+# Skonfiguruj przycisk następniej strony:
+itemsLoreEditorNextPage:
+  slot: 49
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cNastępna strona"]}'
+  customModelData: 1001
+# Skonfiguruj item opisu:
+itemsLoreEditorPresenter:
+  legacy: true
+  v: 4189
+  type: PAPER
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"","extra":["&6Wybierz linie"]}'
+    lore:
+    - '{"text":"","extra":[" &8» &7Linia: &f{line}"]}'
+    - '""'
+    - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby edytować linię!"]}'
+    - '{"text":"","extra":[" &8» &aKliknij &2SHIFT + LEWYM&a, aby usunąć linie!"]}'
+
+# Skonfiguruj slot pod którym znajduje się przycisk powrotu:
+itemsLoreEditorReturnSlot: 48
+
+# Skonfiguruj slot pod którym znajduje się przycisk dodania nowej lini:
+itemsLoreEditorAddLineSlot: 51
+
+# Skonfiguruj ignorowane sloty:
+itemsLoreEditorIgnoredSlots:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 17
+- 18
+- 26
+- 27
+- 35
+- 36
+- 44
+- 45
+- 46
+- 47
+- 48
+- 49
+- 50
+- 51
+- 52
+- 53
+
+# Skonfiguruj menu:
+activePotionsMenu:
+  title: '&8Aktywne eliksiry'
+  rows: 6
+  items:
+  - slot: 49
+    itemStack:
+      legacy: true
+      v: 4189
+      type: BARRIER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&cPowrót"]}'
+    customModelData: 1001
+# Skonfiguruj slot pod którym znajduje się przycisk powrotu:
+activePotionsMenuReturnSlot: 49
+
+# Skonfiguruj menu:
+itemsCooldownsMenu:
+  title: '&8Skonfiguruj cooldowny'
+  rows: 6
+  items:
+  - slot: 49
+    itemStack:
+      legacy: true
+      v: 4189
+      type: BARRIER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&cPowrót"]}'
+    customModelData: 1001
+# Skonfiguruj przycisk poprzedniej strony:
+itemsCooldownsPreviousPage:
+  slot: 48
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cPoprzednia strona"]}'
+  customModelData: 1001
+# Skonfiguruj przycisk następniej strony:
+itemsCooldownsNextPage:
+  slot: 50
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cNastępna strona"]}'
+  customModelData: 1001
+# Skonfiguruj slot pod którym znajduje się przycisk powrotu:
+itemsCooldownsReturnSlot: 49
+
+# Skonfiguruj slot pod którym znajduje się przycisk dodania regionu:
+itemsCooldownsAddRegionSlot: 51
+
+# Skonfiguruj item cooldownu:
+itemsCooldownsPresenter:
+  legacy: true
+  v: 4189
+  type: PAPER
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"","extra":["&6Wybierz przedmiot"]}'
+    lore:
+    - '{"text":"","extra":[" &8» &7Przedmiot: &f{name}"]}'
+    - '{"text":"","extra":[" &8» &7Cooldown: &f{cooldown}"]}'
+    - '""'
+    - '{"text":"","extra":[" &8» &7Po kliknięciu gui zostanie &czamknięte"]}'
+    - '{"text":"","extra":[" &8» &7i będziesz musiał wpisać wartość na &echacie"]}'
+    - '""'
+    - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby edytować cooldown!"]}'
+
+# Skonfiguruj ignorowane sloty:
+itemsCooldownsIgnoredSlots:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 17
+- 18
+- 26
+- 27
+- 35
+- 36
+- 44
+- 45
+- 46
+- 47
+- 48
+- 49
+- 50
+- 51
+- 52
+- 53
+
+# Skonfiguruj menu:
+blockedRegionsMenu:
+  title: '&8Skonfiguruj regiony'
+  rows: 6
+  items:
+  - slot: 48
+    itemStack:
+      legacy: true
+      v: 4189
+      type: BARRIER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&cPowrót"]}'
+    customModelData: 1001
+  - slot: 51
+    itemStack:
+      legacy: true
+      v: 4189
+      type: LIME_DYE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&aDodaj region"]}'
+    customModelData: 1001
+# Skonfiguruj przycisk poprzedniej strony:
+blockedRegionsPreviousPage:
+  slot: 47
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cPoprzednia strona"]}'
+  customModelData: 1001
+# Skonfiguruj przycisk następniej strony:
+blockedRegionsNextPage:
+  slot: 49
+  itemStack:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&cNastępna strona"]}'
+  customModelData: 1001
+# Skonfiguruj slot pod którym znajduje się przycisk powrotu:
+blockedRegionsReturnSlot: 48
+
+# Skonfiguruj item cooldownu:
+blockedRegionsPresenter:
+  legacy: true
+  v: 4189
+  type: PAPER
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"","extra":["&6Wybierz przedmiot"]}'
+    lore:
+    - '{"text":"","extra":[" &8» &7Region: &f{name}"]}'
+    - '""'
+    - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby usunąć region!"]}'
+
+# Skonfiguruj ignorowane sloty:
+blockedRegionsIgnoredSlots:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 17
+- 18
+- 26
+- 27
+- 35
+- 36
+- 44
+- 45
+- 46
+- 47
+- 48
+- 49
+- 50
+- 51
+- 52
+- 53
+
+# Skonfiguruj menu:
+noticeMenu:
+  title: '&8Ustawienia powiadomień'
+  rows: 3
+  items:
+  - slot: 11
+    itemStack:
+      legacy: true
+      v: 4189
+      type: LIME_DYE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&6Powiadomienia cooldowny"]}'
+        lore:
+        - '{"text":"","extra":[" &8» &7Status: &f{status}"]}'
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby przełączyć status!"]}'
+    customModelData: 1001
+  - slot: 13
+    itemStack:
+      legacy: true
+      v: 4189
+      type: LIME_DYE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&6Wszystkie powiadomienia"]}'
+        lore:
+        - '{"text":"","extra":[" &8» &7Status: &f{status}"]}'
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby przełączyć status!"]}'
+    customModelData: 1001
+  - slot: 15
+    itemStack:
+      legacy: true
+      v: 4189
+      type: LIME_DYE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":["&6Wszystkie czasy trwania"]}'
+        lore:
+        - '{"text":"","extra":[" &8» &7Status: &f{status}"]}'
+        - '""'
+        - '{"text":"","extra":[" &8» &aKliknij &2LEWYM&a, aby przełączyć status!"]}'
+    customModelData: 1001
+# Skonfiguruj slot pod którym znajduje się przycisk przełączania wszytskich powiadomień:
+noticeMenuToggleAllSlot: 13
+
+# Skonfiguruj slot pod którym znajduje się przycisk przełączania powiadomień coolodownow:
+noticeMenuToggleCooldownsSlot: 11
+
+# Skonfiguruj slot pod którym znajduje się przycisk przełączania powiadomień czasów trwania:
+noticeMenuToggleDurationsSlot: 15
+
+# Skonfiguruj menu:
+animationMenu:
+  title: '&8Losowanie...'
+  rows: 3
+  items: []
+
+# Skonfiguruj nazwy typow dropow:
+dropNames:
+  LUCKY_BLOCK: LuckyBlock
+  SMALL_GIFT: Mały Upominek
+  SMALL_PRESENT: Mały Prezent
+  BIG_GIFT: Duży Upominek
+  BIG_PRESENT: Duży Prezent
+
+# Skonfiguruj zablokowane regiony:
+blockedRegions:
+- spawn
+
+# Skonfiguruj lodową różdżkę:
+iceWand:
+  name: ice-wand
+  item:
+    legacy: true
+    v: 4189
+    type: BONE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#5790FF&lʟ&#6298F9&lᴏ&#6CA1F2&lᴅ&#77A9EC&lᴏ&#82B2E6&lᴡ&#8CBADF&lᴀ
+        &#A2CBD3&lʀ&#ADD3CD&lᴏ&#B7DBC6&lᴢ&#C2E4C0&lᴅ&#CDECBA&lᴢ&#D7F5B3&lᴋ&#E2FDAD&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo użyciu zabiera przeciwnikom wokół"]}'
+      - '{"text":"","extra":["&8✕ &fwszystkie &dpozytywne efekty potek"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPrzedmiot można trafić w &b&lLodowej &fSkrzyni"]}'
+      - '""'
+      - '{"text":"","extra":["&eKilknij prawym, aby użyć"]}'
+  cmd: 1001
+  blockedRegions: []
+iceWandRange: 10
+iceWandEffects:
+- HEAL
+- ABSORPTION
+- REGENERATION
+- DAMAGE_RESISTANCE
+- INCREASE_DAMAGE
+
+# Skonfiguruj hak:
+hook:
+  name: hook
+  item:
+    material: FISHING_ROD
+    item-meta:
+      display-name: '&#FF5757&lH&#FF3A3A&la&#FF1C1C&lk'
+      lore:
+      - '&8✕ &7Przyciąga cię w miejsce &crzucenia &7haka'
+      - ''
+      - '&8✕ &7Przedmiot pochodzi z eventu &bᴀғᴋ 2024'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj złotą czaszkę:
+goldenSkull:
+  name: golden-skull
+  item:
+    legacy: true
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"","extra":["&#989000&lᴢ&#A19800&lʟ&#A9A000&lᴏ&#B2A900&lᴛ&#BAB100&lᴀ
+        &#CCC100&lᴄ&#D4C900&lᴢ&#DDD100&lᴀ&#E5DA00&ls&#EEE200&lᴢ&#F6EA00&lᴋ&#FFF200&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPosiadając ją w ekwipunku, po śmierci"]}'
+      - '{"text":"","extra":["&8✕ &anie stracimy &fżadnych przedmiotów"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &4&lUwaga! &cPrzedmiot jest jednorazowy"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &eᴘᴏsᴢᴜᴋɪᴡᴀᴄᴢᴇ sᴋᴀʀʙóᴡ
+        2024"]}'
+  cmd: 1001
+  blockedRegions: []
+goldenSkullValue: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWI1MjIxYjI3NjRjZWY2Nzg2YWMxNWVhMDc1NzY4N2UyM2I5NTM2ODY0NTIwMzI0ZGQ0MzkzYjdhYmVhZDFkMSJ9fX0=
+
+# Skonfiguruj nos olafa:
+olafNose:
+  name: olaf-nose
+  item:
+    legacy: true
+    v: 4189
+    type: CARROT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFFFFF&lɴ&#FFF1DF&lᴏ&#FFE4BF&ls &#FFC880&lᴏ&#FFBA60&lʟ&#FFAD40&lᴀ&#FF9F20&lғ&#FF9100&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo uderzeniu gracza odpycha go"]}'
+      - '{"text":"","extra":["&8✕ &fprzy pomocy zaklęcia &cOdrzut IV"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPrzedmiot można trafić w &b&lLodowej &fSkrzyni"]}'
+      enchants:
+        minecraft:knockback: 4
+      ItemFlags:
+      - HIDE_ENCHANTS
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj sierść niedźwiedzia:
+bearFur:
+  name: bear-fur
+  item:
+    legacy: true
+    v: 4189
+    type: PRISMARINE_CRYSTALS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#A9FFFD&ls&#ACFFFD&lɪ&#AFFFFD&lᴇ&#B2FFFD&lʀ&#B5FFFD&ls&#B8FFFD&lᴄ
+        &#BFFFFE&lɴ&#C2FFFE&lɪ&#C5FFFE&lᴇ&#C8FFFE&lᴅ&#CBFFFE&lᴢ&#CEFFFE&lᴡ&#D1FFFE&lɪ&#D4FFFE&lᴇ&#D7FFFE&lᴅ&#DAFFFE&lᴢ&#DDFFFE&lɪ&#E0FFFE&lᴀ
+        &#E6FFFE&lᴘ&#EAFFFF&lᴏ&#EDFFFF&lʟ&#F0FFFF&lᴀ&#F3FFFF&lʀ&#F6FFFF&lɴ&#F9FFFF&lᴇ&#FCFFFF&lɢ&#FFFFFF&lᴏ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo użyciu przez kilka sekund &ctracimy"]}'
+      - '{"text":"","extra":["&8✕ &fo &c50% mnij zdrowia &fgdy jesteśmy atakowani"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPrzedmiot można trafić w &b&lLodowej &fSkrzyni"]}'
+      - '""'
+      - '{"text":"","extra":["&eKilknij prawym, aby użyć"]}'
+  cmd: 1001
+  blockedRegions: []
+bearFurDuration:
+  seconds: 20
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj listy do mikolaja:
+santaLetters:
+  name: santa-letters
+  item:
+    legacy: true
+    v: 4189
+    type: PAPER
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#A9CAFF&lʟ&#AFC4FA&lɪ&#B4BFF4&ls&#BAB9EF&lᴛ
+        &#C6AEE4&lᴅ&#CBA8DF&lᴏ &#D79DD4&lᴍ&#DD98CE&lɪ&#E292C9&lᴋ&#E88CC4&lᴏ&#EE87BE&lʟ&#F481B9&lᴀ&#F97CB3&lᴊ&#FF76AE&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo połączeniu w kowadle z innym"]}'
+      - '{"text":"","extra":["&8✕ &fprzedmiotem &azostanie on z nami &fpo śmierci"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &bśᴡɪąᴛᴇᴄᴢɴᴇɢᴏ 2024"]}'
+  cmd: 1002
+  blockedRegions: []
+santaLettersLore:
+- '&8✕ &6Ten przedmiot jest &achroniony &6i &anie zniknie &6po &cśmierci&6!'
+- '&l&6'
+
+# Skonfiguruj wchlaniacz serc:
+hearthAbsorption:
+  name: hearth-absorption
+  item:
+    legacy: true
+    v: 4189
+    type: CONDUIT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#5A5A5A&lᴡ&#605459&lᴄ&#674D58&lʜ&#6D4756&lʟ&#734055&lᴀ&#7A3A54&lɴ&#803353&lɪ&#872D52&lᴀ&#8D2750&lᴄ&#93204F&lᴢ
+        &#A0134D&ls&#A60D4B&lᴇ&#AD064A&lʀ&#B30049&lᴄ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo uderzeniu przeciwnika zabieramy mu kilka serc"]}'
+      - '{"text":"","extra":["&8✕ &fSerca wracają do niego dopiero po upłynięciu &eokreślonego
+        czasu"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &dᴡᴀʟᴇɴᴛʏɴᴋᴏᴡᴇɢᴏ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+hearthAbsorptionAmount: 8
+hearthAbsorptionDuration:
+  seconds: 20
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj bombonierke:
+bomb:
+  name: bomb
+  item:
+    legacy: true
+    v: 4189
+    type: TNT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFD747&lʙ&#F3D359&lᴏ&#E7CF6C&lᴍ&#DBCB7E&lʙ&#CFC791&lᴏ&#C3C4A3&lɴ&#B6C0B5&lɪ&#AABCC8&lᴇ&#9EB8DA&lʀ&#92B4ED&lᴋ&#86B0FF&lᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo użyciu i uderzeniu przeciwnika, wysyłamy do
+        jego EQ &3tykającą bombe"]}'
+      - '{"text":"","extra":["&8✕ &fBomba wybucha w przedziale od &e10 &fdo &e15 sekund"]}'
+      - '{"text":"","extra":["&8✕ &fPrzeciwnik może ją &czdeaktywować &fpoprzez wyrzucenie
+        jej z ekwipunku"]}'
+      - '""'
+      - '{"text":"","extra":["&4&lUwaga! &cPrzedmiot jest jednorazowy"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &dᴡᴀʟᴇɴᴛʏɴᴋᴏᴡᴇɢᴏ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+bombElement:
+  legacy: true
+  v: 4189
+  type: POPPED_CHORUS_FRUIT
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"","extra":["&#FFD747&lʙ&#F3D359&lᴏ&#E7CF6C&lᴍ&#DBCB7E&lʙ&#CFC791&lᴏ&#C3C4A3&lɴ&#B6C0B5&lɪ&#AABCC8&lᴇ&#9EB8DA&lʀ&#92B4ED&lᴋ&#86B0FF&lᴀ"]}'
+    enchants:
+      minecraft:vanishing_curse: 1
+bombElementCmd: 1001
+bombEffect:
+  amplifier: 5
+  duration: 100
+  type: SLOW
+bombDuration:
+  seconds: 15
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj smocza fajerwerke:
+dragonFirework:
+  name: dragon-firework
+  item:
+    legacy: true
+    v: 4189
+    type: FIREWORK_ROCKET
+    meta:
+      ==: ItemMeta
+      meta-type: FIREWORK
+      display-name: '{"text":"","extra":["&#8300FF&lS&#8900FC&lm&#8F00F9&lo&#9500F5&lc&#9C00F2&lz&#A200EF&la
+        &#AE00E9&lF&#B400E6&la&#BA00E2&lj&#C000DF&le&#C600DC&lr&#CD00D9&lw&#D300D6&le&#D900D2&lr&#DF00CF&lk&#E500CC&la"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &7Nieskończona fajerwerka"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &bᴀғᴋ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj koze:
+goat:
+  name: goat
+  item:
+    legacy: true
+    v: 4189
+    type: SHULKER_SHELL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF2D00&lᴋ&#F63700&lᴏ&#EE4000&lᴢ&#E54A00&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo użyciu na przeciwniku, mamy szansę na"]}'
+      - '{"text":"","extra":["&8✕ &fzamknięcie nas w &dklatce&f, w której"]}'
+      - '{"text":"","extra":["&8✕ &fmamy &61 vs 1 &fprzez określony czas"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &esᴢᴋᴏʟɴᴇɢᴏ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+goatTime: 20
+goatSize: 15.0
+goatChance: 100.0
+goatBossBarTitle: '&4⚔ &cCzas do końca: &f{time} &4⚔'
+goatBossBarColor: RED
+goatBossBarStyle: SOLID
+goatDuration:
+  seconds: 10
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj slodkie jablko:
+sweetApple:
+  name: sweet-apple
+  item:
+    legacy: true
+    v: 4189
+    type: ENCHANTED_GOLDEN_APPLE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF4BE2&ls&#FF54E3&lʟ&#FF5DE5&lᴏ&#FF65E6&lᴅ&#FF6EE8&lᴋ&#FF77E9&lɪ&#FF80EA&lᴇ
+        &#FF91ED&lᴊ&#FF9AEE&lᴀ&#FFA3F0&lʙ&#FFABF1&lʟ&#FFB4F3&lᴋ&#FFBDF4&lᴏ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo zjedzeniu mamy szanse na"]}'
+      - '{"text":"","extra":["&8✕ &fotrzymanie większej ilości &edodatkowych serc"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+sweetAppleChance: 25
+
+# Skonfiguruj slodkie jablko:
+skypvpApple:
+  name: skypvp-apple
+  item:
+    legacy: true
+    v: 4189
+    type: ENCHANTED_GOLDEN_APPLE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF4BE2&ls&#FF54E3&lʟ&#FF5DE5&lᴏ&#FF65E6&lᴅ&#FF6EE8&lᴋ&#FF77E9&lɪ&#FF80EA&lᴇ
+        &#FF91ED&lᴊ&#FF9AEE&lᴀ&#FFA3F0&lʙ&#FFABF1&lʟ&#FFB4F3&lᴋ&#FFBDF4&lᴏ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo zjedzeniu mamy szanse na"]}'
+      - '{"text":"","extra":["&8✕ &fotrzymanie większej ilości &edodatkowych serc"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+skypvpAppleChance: 25
+
+# Skonfiguruj lupe oswiecenia:
+magnifyingGlass:
+  name: magnifying-glass
+  item:
+    legacy: true
+    v: 4189
+    type: SOUL_TORCH
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#F6FFC5&lʟ&#E4FFC9&lᴜ&#D3FFCD&lᴘ&#C1FFD1&lᴀ
+        &#9EFFDA&lᴏ&#8DFFDE&lś&#7BFFE2&lᴡ&#69FFE6&lɪ&#58FFEA&lᴇ&#46FFEE&lᴄ&#35FFF3&lᴇ&#23FFF7&lɴ&#12FFFB&lɪ&#00FFFF&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo uderzeniu nim gracza, dostajemy informację"]}'
+      - '{"text":"","extra":["&8✕ &fna czacie o &bstanie jego zbroi &foraz ilości
+        &6totemów &fw ekwipunku"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj poke ball:
+pokeBall:
+  name: poke-ball
+  item:
+    legacy: true
+    v: 4189
+    type: HEART_OF_THE_SEA
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&c&lᴘᴏᴋᴇ&f&lʙᴀʟʟ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo kilknięciu &6prawym &fwyrzucamy &cᴘᴏᴋᴇʙᴀʟʟ&f,
+        jeśli trafimy"]}'
+      - '{"text":"","extra":["&8✕ &fnim w gracza mamy szanse na &aprzeteleportowanie
+        go &fdo nas"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+pokeBallChance: 90
+
+# Skonfiguruj piernik:
+gingerbread:
+  name: gingerbread
+  item:
+    legacy: true
+    v: 4189
+    type: COOKIE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFB763&lᴘ&#FFBE71&lɪ&#FFC47F&lᴇ&#FFCB8D&lʀ&#FFD19B&lɴ&#FFD8A9&lɪ&#FFDEB7&lᴋ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &cPrzedmiot jest jednorazowy"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo użyciu otrzymujesz silny &cefekt regenracji
+        &fzdrowia"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &bśᴡɪąᴛᴇᴄᴢɴᴇɢᴏ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+gingerbreadEffect:
+  amplifier: 4
+  duration: 200
+  type: REGENERATION
+
+# Skonfiguruj gumke:
+rubber:
+  name: rubber
+  item:
+    legacy: true
+    v: 4189
+    type: FIRE_CHARGE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF76C2&lɢ&#FF8ECD&lᴜ&#FFA6D8&lᴍ&#FFBEE2&lᴋ&#FFD6ED&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo użyciu, wszystkie bloki w obrębie"]}'
+      - '{"text":"","extra":["&8✕ &fkilku kratek zostają &cwymazane"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &esᴢᴋᴏʟɴᴇɢᴏ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+rubberAllowedBlocks:
+- COBWEB
+- WHITE_WOOL
+rubberRangeY: 6
+rubberRangeX: 6
+
+# Skonfiguruj puszke pandory:
+pandoraBox:
+  name: pandora-box
+  item:
+    legacy: true
+    v: 4189
+    type: FLOWER_POT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#7F00BC&lᴘ&#870FC1&lᴜ&#8E1FC6&ls&#962ECB&lᴢ&#9D3ED1&lᴋ&#A54DD6&lᴀ
+        &#B46CE0&lᴘ&#BC7CE5&lᴀ&#C48BEA&lɴ&#CB9BF0&lᴅ&#D3AAF5&lᴏ&#DABAFA&lʀ&#E2C9FF&lʏ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo użyciu, mamy szansę na otrzymanie pozytywnego"]}'
+      - '{"text":"","extra":["&8✕ &fefektu &cSiły II &flub negatywnego &3Spowolnienia"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &4&lUwaga! &cPrzedmiot jest jednorazowy"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &eᴘᴏsᴢᴜᴋɪᴡᴀᴄᴢᴇ sᴋᴀʀʙóᴡ
+        2024"]}'
+  cmd: 1001
+  blockedRegions: []
+pandoraBoxEffects:
+- amplifier: 1
+  duration: 100
+  type: INCREASE_DAMAGE
+- amplifier: 0
+  duration: 100
+  type: SLOW
+
+# Skonfiguruj horus ucieczki:
+escapeHorus:
+  name: escape-horus
+  item:
+    legacy: true
+    v: 4189
+    type: CHORUS_FRUIT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF8AF6&lᴄ&#FB8DF2&lʜ&#F78FEF&lᴏ&#F292EB&lʀ&#EE94E7&lᴜ&#EA97E4&ls
+        &#E29CDD&lᴜ&#DD9FD9&lᴄ&#D9A1D5&lɪ&#D5A4D2&lᴇ&#D1A6CE&lᴄ&#CCA9CA&lᴢ&#C8ABC7&lᴋ&#C4AEC3&lɪ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo użyciu mamy szanse na &dprzeteleportowanie"]}'
+      - '{"text":"","extra":["&8✕ &fsię do &elosowego gracza &fw obrębie kilku kratek"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+escapeHorusRange: 3
+
+# Skonfiguruj rozdzke wiedzmy:
+witchWand:
+  name: witch-wand
+  item:
+    legacy: true
+    v: 4189
+    type: END_ROD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#5B7FFF&lʀ&#5786F4&ló&#538DE9&lż&#4F93DE&lᴅ&#4C9AD3&lż&#48A1C8&lᴋ&#44A8BD&lᴀ
+        &#3CB5A8&lᴡ&#38BC9D&lɪ&#34C392&lᴇ&#31CA87&lᴅ&#2DD07C&lź&#29D771&lᴍ&#25DE66&lʏ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPotężna róźdżka posiadająca &dwiele zaklęć&f!"]}'
+      - '{"text":"","extra":["&8✕ &fKliknij &eLPM&f, aby rzucić czas &bszybkości"]}'
+      - '{"text":"","extra":["&8✕ &fKliknij &ePPM&f, aby rzucić czas &dlewitacji"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+witchWandRadius: 7
+witchWandLeftEffect:
+  amplifier: 0
+  duration: 140
+  type: SPEED
+witchWandRightEffect:
+  amplifier: 1
+  duration: 140
+  type: LEVITATION
+
+# Skonfiguruj klątwę górnika:
+curseOfMiner:
+  name: curse-of-miner
+  item:
+    material: GOLDEN_PICKAXE
+    item-meta:
+      display-name: '&#00BC08&lᴋ&#0EBD16&lʟ&#1DBF24&lᴀ&#2BC031&lᴛ&#39C23F&lᴡ&#48C34D&lᴀ
+        &#64C668&lɢ&#72C876&ló&#81C984&lʀ&#8FCB92&lɴ&#9DCC9F&lɪ&#ACCEAD&lᴋ&#BACFBB&lᴀ'
+      lore:
+      - '&8✕ &fPo uderzeniu nim gracza, mamy szansę na zebranie'
+      - '&8✕ &fmu możliwości &6rozkopywania bloków &fprzez kilka sekund'
+      - ''
+      - '&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2024'
+  cmd: 1001
+  blockedRegions: []
+curseOfMinerDuration:
+  seconds: 20
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj torbe kangura:
+kangarooBag:
+  name: kangaroo-bag
+  item:
+    legacy: true
+    v: 4189
+    type: ORANGE_SHULKER_BOX
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"text":"","extra":["&#FFBF65&lᴛ&#FFC15D&lᴏ&#FFC354&lʀ&#FFC64C&lʙ&#FFC843&lᴀ
+        &#FFCC33&lᴋ&#FFCE2A&lᴀ&#FFD022&lɴ&#FFD319&lɢ&#FFD511&lᴜ&#FFD708&lʀ&#FFD900&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fTrzymając torbę w ekwipunku trafiają do niej"]}'
+      - '{"text":"","extra":["&8✕ &fwszystkie &ecenne &fprzedmioty z &czabitych graczy"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2024"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &6Kliknij prawym, aby otworzyć!"]}'
+      blockMaterial: ORANGE_SHULKER_BOX
+  cmd: 1001
+  blockedRegions: []
+kangarooBagAllowed:
+- NETHERITE_HELMET
+- NETHERITE_CHESTPLATE
+- NETHERITE_LEGGINGS
+- NETHERITE_BOOTS
+- NETHERITE_SWORD
+- NETHERITE_PICKAXE
+- ENCHANTED_GOLDEN_APPLE
+- GOLDEN_APPLE
+
+# Skonfiguruj trójząb zniszczenia:
+tridentOfDestroy:
+  name: trident-of-destroy
+  item:
+    material: TRIDENT
+    item-meta:
+      display-name: '&#3AB4FF&lᴛ&#3DB5FF&lʀ&#41B6FF&ló&#44B7FF&lᴊ&#48B7FF&lᴢ&#4BB8FF&lᴀ&#4FB9FF&lʙ
+        &#56BBFF&lᴢ&#59BCFF&lɴ&#5CBCFF&lɪ&#60BDFF&ls&#63BEFF&lᴢ&#67BFFF&lᴄ&#6AC0FF&lᴢ&#6EC1FF&lᴇ&#71C1FF&lɴ&#75C2FF&lɪ&#78C3FF&lᴀ'
+      lore:
+      - '&8✕ &fGdy uderzamy gracza, nadajemy'
+      - '&8✕ &fmu potężną serie &bpiorónów &foraz mamy szanse na &cczęściowe zniszczenie
+        &fjego zbroi'
+      enchantments:
+        LOYALTY: 3
+      item-flags:
+      - HIDE_ENCHANTS
+  cmd: 1001
+  blockedRegions: []
+tridentOfDestroyDuration:
+  seconds: 10
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj gwiezdny napierśnik:
+spaceChestplate:
+  name: space-chestplate
+  item:
+    material: CHAINMAIL_CHESTPLATE
+    item-meta:
+      display-name: '&#FF0000&lɢ&#FF2A00&lᴡ&#FF5500&lɪ&#FF7F00&lᴇ&#FFAA00&lᴢ&#FFD400&lᴅ&#FFFF00&lɴ&#AAFF00&lʏ
+        &#00FF00&lɴ&#00AA55&lᴀ&#0055AA&lᴘ&#0000FF&lɪ&#1900D5&lᴇ&#3200AC&lʀ&#4B0082&lś&#63009D&lɴ&#7C00B8&lɪ&#9400D3&lᴋ'
+      lore:
+      - '&#3F58FF&l[&#3A61FC&l❤&#356BF9&l] &#2A7DF2&lO&#2586EF&lc&#2090EC&lh&#1A99E9&lr&#15A2E6&lo&#10ABE3&ln&#0BB5DF&la
+        &#00C7D9&l44'
+      - ''
+      - '&8✕ &6Przedmiot jedyny w swoim rodzaju!'
+      - '&8✕ &7Posiada go &etylko jedna osoba &7na całym serwerze'
+      - '&8✕ &7oraz nie da się go &c&lzniszczyć &7w żaden sposób!'
+      - ''
+      - '&8☰ &eBonusy &7po założeniu:'
+      - '&8➥ &cSiła II'
+      - '&8➥ &bSzybkość I'
+      - '&8➥ &dSzanse na zablokowanie uderzenia'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 44
+  cmd: 1001
+  blockedRegions: []
+spaceChestplateChance: 10
+
+# Skonfiguruj laskę cukrową:
+sugarCane:
+  name: sugar-cane
+  item:
+    legacy: true
+    v: 4189
+    type: SUGAR_CANE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF4F4F&lʟ&#FF5C5C&lᴀ&#FF6A6A&ls&#FF7777&lᴋ&#FF8484&lᴀ
+        &#FF9F9F&lᴄ&#FFACAC&lᴜ&#FFB9B9&lᴋ&#FFC6C6&lʀ&#FFD4D4&lᴏ&#FFE1E1&lᴡ&#FFEEEE&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fTrzymając w drugiej ręce otrzymujesz &c5&4❤ &fi
+        efekt &aSaturacji"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &bśᴡɪąᴛᴇᴄᴢɴᴇɢᴏ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj lasso:
+lasso:
+  name: lasso
+  item:
+    legacy: true
+    v: 4189
+    type: LEAD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFDC5F&lʟ&#FFD555&lᴀ&#FFCF4C&ls&#FFC842&ls&#FFC138&lᴏ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo zarzuceniu nim na wroga, nie może się on"]}'
+      - '{"text":"","extra":["&8✕ &fod nas oddalić &epowyżej 10 kratek"]}'
+      - '{"text":"","extra":["&8✕ &fPo ponowym kliknięciu &aprzyciąga go &fdo nas"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &eᴘᴏsᴢᴜᴋɪᴡᴀᴄᴢᴇ sᴋᴀʀʙóᴡ
+        2024"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &6Kliknij prawym na gracza, aby aktywować!"]}'
+  cmd: 1001
+  blockedRegions: []
+lassoDuration:
+  seconds: 10
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj dyniowy granat:
+pumpkinGrenade:
+  name: pumpkin-grenade
+  item:
+    legacy: true
+    v: 4189
+    type: JACK_O_LANTERN
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFAB57&lᴅ&#FCA752&lʏ&#F9A24C&lɴ&#F59E47&lɪ&#F29A41&lᴏ&#EF953C&lɢ&#EC9136&lʟ&#E88D31&lᴏ&#E5892C&lᴡ&#E28426&lʏ
+        &#DB7C1B&lɢ&#D87716&lʀ&#D57310&lᴀ&#D26F0B&lɴ&#CE6A05&lᴀ&#CB6600&lᴛ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fJednorazowy przedmiot rzucany, po użyciu hełmy"]}'
+      - '{"text":"","extra":["&8✕ &fosób dotkniętych czarem zostaje &6zmienione w
+        dynie"]}'
+      - '{"text":"","extra":["&8✕ &fna okres &akilku sekund&f!"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+pumpkinGrenadeRange: 5
+pumpkinGrenadeDuration:
+  seconds: 10
+  minutes: 0
+  hours: 0
+  days: 0
+pumpkinGrenadeElement:
+  legacy: true
+  v: 4189
+  type: CARVED_PUMPKIN
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"","extra":["&#FFAB57&lᴅ&#FCA752&lʏ&#F9A24C&lɴ&#F59E47&lɪ&#F29A41&lᴏ&#EF953C&lɢ&#EC9136&lʟ&#E88D31&lᴏ&#E5892C&lᴡ&#E28426&lʏ
+      &#DB7C1B&lɢ&#D87716&lʀ&#D57310&lᴀ&#D26F0B&lɴ&#CE6A05&lᴀ&#CB6600&lᴛ"]}'
+    enchants:
+      minecraft:binding_curse: 1
+      minecraft:vanishing_curse: 1
+
+# Skonfiguruj mały upominek:
+smallGift:
+  name: small-gift
+  item:
+    legacy: true
+    v: 4189
+    type: HORN_CORAL_BLOCK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FEFC8D&lᴍ&#FEFC94&lᴀ&#FEFC9B&lʟ&#FEFDA2&lʏ
+        &#FEFDB0&lᴜ&#FFFDB8&lᴘ&#FFFDBF&lᴏ&#FFFDC6&lᴍ&#FFFECD&lɪ&#FFFED4&lɴ&#FFFEDB&lᴇ&#FFFEE2&lᴋ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPrzedmiot ten skrywa wiele ukrytych nagród, aby"]}'
+      - '{"text":"","extra":["&8✕ &fotworzyć postaw go na ziemie"]}'
+  cmd: 1001
+  blockedRegions: []
+smallGiftCount: 2
+
+# Skonfiguruj duży upominek:
+bigGift:
+  name: big-gift
+  item:
+    legacy: true
+    v: 4189
+    type: BRAIN_CORAL_BLOCK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#EF9EFF&lᴅ&#F0A6FF&lᴜ&#F2AEFF&lż&#F3B6FF&lʏ
+        &#F6C6FF&lᴜ&#F7CEFF&lᴘ&#F8D6FF&lᴏ&#FADEFF&lᴍ&#FBE6FF&lɪ&#FCEEFF&lɴ&#FEF6FF&lᴇ&#FFFEFF&lᴋ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPrzedmiot ten skrywa wiele ukrytych nagród, aby"]}'
+      - '{"text":"","extra":["&8✕ &fotworzyć postaw go na ziemie"]}'
+  cmd: 1001
+  blockedRegions: []
+bigGiftCount: 3
+
+# Skonfiguruj serce:
+heart:
+  name: heart
+  item:
+    legacy: true
+    v: 4189
+    type: RED_DYE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&c&lSerce"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo kliknięciu otrzymujesz &41❤"]}'
+  cmd: 1001
+  blockedRegions: []
+heartLimit: 20
+
+# Skonfiguruj ulepszone serce:
+upgradedHeart:
+  name: upgraded-heart
+  item:
+    legacy: true
+    v: 4189
+    type: ORANGE_DYE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFA900&lᴜ&#FFAE0A&lʟ&#FFB214&lᴇ&#FFB71E&lᴘ&#FFBC29&ls&#FFC033&lᴢ&#FFC53D&lᴏ&#FFCA47&lɴ&#FFCE51&lᴇ
+        &#FFD765&ls&#FFDC70&lᴇ&#FFE17A&lʀ&#FFE584&lᴄ&#FFEA8E&lᴇ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo kliknięciu otrzymujesz &41❤"]}'
+      - '{"text":"","extra":["&8✕ &fMożesz użyć posiadając od &e30❤"]}'
+  cmd: 1001
+  blockedRegions: []
+upgradedHeartLimit: 30
+
+# Skonfiguruj rozge:
+stick:
+  name: stick
+  item:
+    legacy: true
+    v: 4189
+    type: STICK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#6D5D3F&lʀ&#837252&ló&#998765&lᴢ&#AE9B77&lɢ&#C4B08A&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo uderzeniu przeciwnika &cblokujemy &fmu"]}'
+      - '{"text":"","extra":["&8✕ &fmożliwość korzystania z &7elytry"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z &6sᴋʀᴢʏɴɪ ᴍɪᴋᴏʟᴀᴊᴀ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+stickDuration:
+  seconds: 10
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj kwiatuszek:
+flower:
+  name: flower
+  item:
+    legacy: true
+    v: 4189
+    type: POPPY
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF7887&lᴋ&#F5848A&lᴡ&#EA908D&lɪ&#E09B91&lᴀ&#D6A794&lᴛ&#CBB397&lᴜ&#C1BF9A&ls&#B7CA9E&lᴢ&#ACD6A1&lᴇ&#A2E2A4&lᴋ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Po uderzeniu gracza odpycha go"]}'
+      - '{"text":"","extra":["&8✕ &7przy pomocy zaklęcia &cOdrzut IV"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &dᴡᴀʟᴇɴᴛʏɴᴋᴏᴡᴇɢᴏ 2024"]}'
+      enchants:
+        minecraft:knockback: 4
+      ItemFlags:
+      - HIDE_ENCHANTS
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj miecz chwały:
+glorySword:
+  name: glory-sword
+  item:
+    material: NETHERITE_SWORD
+    item-meta:
+      display-name: '&#32FF96&lᴍ&#43FF88&lɪ&#55FF7B&lᴇ&#66FF6D&lᴄ&#77FF5F&lᴢ &#9AFF44&lᴄ&#ACFF37&lʜ&#BDFF29&lᴡ&#CEFF1B&lᴀ&#E0FF0E&lʟ&#F1FF00&lʏ'
+      lore:
+      - '&8✕ &fPosiada zaklęcie &cOstrość VI'
+      - ''
+      - '&8✕ &fUderzając gracza tym mieczem, mamy szansę'
+      - '&8✕ &fna postawienie mu &epajęczyny &fpod nogami'
+      - ''
+      - '&8✕ &7Przedmiot pochodzi z eventu &esᴢᴋᴏʟɴᴇɢᴏ 2024'
+      enchantments:
+        DAMAGE_ALL: 6
+      item-flags:
+      - HIDE_ENCHANTS
+  cmd: 1001
+  blockedRegions: []
+glorySwordChance: 20
+
+# Skonfiguruj kolce jeza:
+hedgehogSpikes:
+  name: hedgehog-spikes
+  item:
+    legacy: true
+    v: 4189
+    type: WEEPING_VINES
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#D89D2B&lᴋ&#DCA63C&lᴏ&#E1AE4D&lʟ&#E5B75E&lᴄ&#E9C06F&lᴇ
+        &#F2D190&lᴊ&#F6DAA1&lᴇ&#FBE2B2&lż&#FFEBC3&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo użyciu przez kilka sekund mamy szansę na blokowanie"]}'
+      - '{"text":"","extra":["&8✕ &fuderzeń oraz oddawanie &cotrzymanych obrażeń &frywalowi"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2024"]}'
+  cmd: 1001
+  blockedRegions: []
+hedgehogSpikesDuration:
+  seconds: 5
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj łuk kupidyna:
+cupidBow:
+  name: cupid-bow
+  item:
+    material: BOW
+    item-meta:
+      display-name: '&#FF676B&lʟ&#FF6872&lᴜ&#FF6879&lᴋ &#FF6988&lᴋ&#FF6A8F&lᴜ&#FF6A96&lᴘ&#FF6B9D&lɪ&#FF6BA4&lᴅ&#FF6CAC&lʏ&#FF6CB3&lɴ&#FF6DBA&lᴀ'
+      lore:
+      - ''
+      - '&8✕ &fSłuży do strzelania na &6&lᴍᴀᴘɪᴇ ᴇᴠᴇɴᴛᴏᴡᴇᴊ &f(&e/event&f)'
+      - '&8✕ &fMożesz go ulepszyć u NPC &c&lᴜʟᴇᴘsᴢ sᴡóᴊ ʟᴜᴋ'
+      - ''
+      - '&8✕ &7Przedmiot pochodzi z eventu &dᴡᴀʟᴇɴᴛʏɴᴋᴏᴡᴇɢᴏ 2025'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj miłosną torbę:
+loveBag:
+  name: love-bag
+  item:
+    legacy: true
+    v: 4189
+    type: PINK_SHULKER_BOX
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"text":"","extra":["&#FF676B&lᴍ&#FF716B&lɪ&#FF7C6B&lʟ&#FF866C&lᴏ&#FF906C&ls&#FF9B6C&lɴ&#FFA56C&lᴀ
+        &#FFBA6C&lᴛ&#FFC46D&lᴏ&#FFCE6D&lʀ&#FFD96D&lʙ&#FFE36D&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fTrzymając torbę w ekwipunku trafiają do niej"]}'
+      - '{"text":"","extra":["&8✕ &fwszystkie &ecenne &fprzedmioty z &czabitych graczy"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &dᴡᴀʟᴇɴᴛʏɴᴋᴏᴡᴇɢᴏ 2025"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &6Kliknij prawym, aby otworzyć!"]}'
+      blockMaterial: PINK_SHULKER_BOX
+  cmd: 1001
+  blockedRegions: []
+loveBagAllowed:
+- NETHERITE_HELMET
+- NETHERITE_CHESTPLATE
+- NETHERITE_LEGGINGS
+- NETHERITE_BOOTS
+- NETHERITE_SWORD
+- NETHERITE_PICKAXE
+- ENCHANTED_GOLDEN_APPLE
+- GOLDEN_APPLE
+
+# Skonfiguruj duży prezent:
+bigPresent:
+  name: big-present
+  item:
+    legacy: true
+    v: 4189
+    type: WARPED_WART_BLOCK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFC400&lᴅ&#FFC003&lᴜ&#FFBC07&lż&#FFB90A&lʏ
+        &#FFB111&lᴘ&#FFAD14&lʀ&#FFAD14&lᴇ&#FFAD14&lᴢ&#FFAD14&lᴇ&#FFAD14&lɴ&#FFAD14&lᴛ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPrzedmiot ten skrywa wiele ukrytych nagród, aby"]}'
+      - '{"text":"","extra":["&8✕ &fotworzyć postaw go na ziemie"]}'
+  cmd: 1001
+  blockedRegions: []
+bigPresentMaxCount: 6
+
+# Skonfiguruj mały prezent:
+smallPresent:
+  name: small-present
+  item:
+    legacy: true
+    v: 4189
+    type: NETHER_WART_BLOCK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF676B&lᴍ&#FF7474&lᴀ&#FF817D&lʟ&#FF8E86&lʏ
+        &#FFA898&lᴘ&#FFB4A0&lʀ&#FFC1A9&lᴇ&#FFCEB2&lᴢ&#FFDBBB&lᴇ&#FFE8C4&lɴ&#FFF5CD&lᴛ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPrzedmiot ten skrywa wiele ukrytych nagród, aby"]}'
+      - '{"text":"","extra":["&8✕ &fotworzyć postaw go na ziemie"]}'
+  cmd: 1001
+  blockedRegions: []
+smallPresentMaxCount: 3
+
+# Skonfiguruj tornado:
+tornado:
+  name: tornado
+  item:
+    legacy: true
+    v: 4189
+    type: PHANTOM_MEMBRANE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#BC4FFF&lᴛ&#C059FF&lᴏ&#C362FF&lʀ&#C76CFF&lɴ&#CB75FF&lᴀ&#CE7FFF&lᴅ&#D288FF&lᴏ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo użyciu przyciąga do nas"]}'
+      - '{"text":"","extra":["&8✕ &ewszystkich graczy &fw odrębie kilku kratek"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2025"]}'
+  cmd: 1001
+  blockedRegions: []
+tornadoRadius: 6
+
+# Skonfiguruj kołczan ze strzałami:
+quiver:
+  name: quiver
+  item:
+    legacy: true
+    v: 4189
+    type: HOPPER
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"text":"","extra":["&#FF67AF&lᴋ&#FD62A9&lᴏ&#FB5CA2&lʟ&#F9579C&lᴄ&#F75195&lᴢ&#F54C8F&lᴀ&#F34688&lɴ
+        &#EF3C7C&lᴢ&#ED3675&lᴇ &#E92B68&ls&#E72662&lᴛ&#E5215C&lʀ&#E31B55&lᴢ&#E1164F&lᴀ&#DF1048&lʟ&#DD0B42&lᴀ&#DB053B&lᴍ&#D90035&lɪ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &FPo użyciu tego przedmiotu otrzymujesz"]}'
+      - '{"text":"","extra":["&8✕ &fod &e100 do 50 &fstrzał miłości, które możesz"]}'
+      - '{"text":"","extra":["&8✕ &fużyć aby ulepszyć łuk miłości u NPC &dᴜʟᴇᴘsᴢᴇɴɪᴀ
+        ʟᴜᴋᴜ ᴍɪʟᴏśᴄɪ"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &dᴡᴀʟᴇɴᴛʏɴᴋᴏᴡᴇɢᴏ 2025"]}'
+      blockMaterial: HOPPER
+  cmd: 1001
+  blockedRegions: []
+quiverMin: 50
+quiverMax: 100
+
+# Skonfiguruj strzałę miłości:
+loveArrow:
+  name: love-arrow
+  item:
+    legacy: true
+    v: 4189
+    type: ARROW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#E3B5FF&ls&#E3B5FF&lᴛ&#E3B5FF&lʀ&#E3B5FF&lᴢ&#E3B5FF&lᴀ&#E3B5FF&lʟ&#E3B5FF&lᴀ
+        &#E3B5FF&lᴍ&#E3B5FF&lɪ&#E3B5FF&lʟ&#E3B5FF&lᴏ&#E3B5FF&lś&#E3B5FF&lᴄ&#E3B5FF&lɪ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPrzedmiot potrzebny do &awymian &fna &6&lᴍᴀᴘɪᴇ
+        ᴇᴠᴇɴᴛᴏᴡᴇᴊ &4(&e/event&4)"]}'
+      - '{"text":"","extra":["&8✕ &aWymiany &fmożesz dokonać u NPC &#FFEFB5&lᴡ&#FFEEB0&lʏ&#FFEDAA&lᴛ&#FFEBA5&lᴡ&#FFEA9F&lᴀ&#FFE99A&lʀ&#FFE894&lᴢ&#FFE78F&lᴀ&#FFE589&lɴ&#FFE484&lɪ&#FFE37E&lᴇ
+        &#FFE173&lᴜ&#FFDF6E&lᴘ&#FFDE68&lᴏ&#FFDD63&lᴍ&#FFDC5D&lɪ&#FFDB58&lɴ&#FFD952&lᴋ&#FFD84D&ló&#FFD747&lᴡ"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &dᴡᴀʟᴇɴᴛʏɴᴋᴏᴡᴇɢᴏ 2025"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj usuwacz pajeczyn:
+cobwebRemover:
+  name: cobweb-remover
+  item:
+    legacy: true
+    v: 4189
+    type: BLAZE_ROD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&6&lUsuwacz Pajęczyn"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo kliknięciu wyczyści obok pajęczyny"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj oko yeti:
+yetiEye:
+  name: yeti-eye
+  item:
+    legacy: true
+    v: 4189
+    type: ENDER_EYE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#E351FF&lᴏ&#C36AE4&lᴋ&#A283CA&lᴏ &#61B495&lʏ&#41CD7A&lᴇ&#20E660&lᴛ&#00FF45&lɪ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo użyciu osoby wokół dostają &aefekt osłabienia"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPrzedmiot można trafić w &b&lLodowej &fSkrzyni"]}'
+      - '""'
+      - '{"text":"","extra":["&eKliknij prawym, aby użyć"]}'
+  cmd: 1001
+  blockedRegions: []
+yetiEyeEffects:
+- amplifier: 0
+  duration: 200
+  type: CONFUSION
+- amplifier: 0
+  duration: 200
+  type: INVISIBILITY
+yetiEyeRange: 6
+yetiEyeDuration:
+  seconds: 10
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj mikstura odmłodzenia:
+regenPotion:
+  name: regen-potion
+  item:
+    legacy: true
+    v: 4189
+    type: HONEY_BOTTLE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF51EA&lᴍ&#F755EB&lɪ&#F059EC&lᴋ&#E85DED&ls&#E061EE&lᴛ&#D964F0&lᴜ&#D168F1&lʀ&#C96CF2&lᴀ
+        &#BA74F4&lᴏ&#B278F5&lᴅ&#AA7CF6&lᴍ&#A380F7&lʟ&#9B84F8&lᴏ&#9388F9&lᴅ&#8C8BFB&lᴢ&#848FFC&lᴇ&#7C93FD&lɴ&#7597FE&lɪ&#6D9BFF&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo wypiciu, natychmiastowo regeneruje"]}'
+      - '{"text":"","extra":["&8✕ &fnasze &azdrowie &fdo pełna"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPrzedmiot można trafić w &b&lLodowej &fSkrzyni"]}'
+  cmd: 1001
+  blockedRegions: []
+regenPotionAmount: 9
+
+# Skonfiguruj milosc na zaboj:
+loveForDead:
+  name: love-for-dead
+  item:
+    legacy: true
+    v: 4189
+    type: GOLD_NUGGET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#B5EFFF&lᴍ&#BAF0F3&lɪ&#BFF1E8&lʟ&#C4F2DC&lᴏ&#CAF4D1&ls&#CFF5C5&lᴄ
+        &#D9F7AE&lɴ&#DEF8A2&lᴀ &#E8FA8B&lᴢ&#EEFC80&lᴀ&#F3FD74&lʙ&#F8FE69&lᴏ&#FDFF5D&lᴊ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo użyciu, losowe osoby &az naszego klanu &fktóre
+        są"]}'
+      - '{"text":"","extra":["&8✕ &fw pobliżu na, otrzymają &e10 dodatkowych serc"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &dᴡᴀʟᴇɴᴛʏɴᴋᴏᴡᴇɢᴏ 2025"]}'
+  cmd: 1001
+  blockedRegions: []
+loveForDeadAmount: 4
+
+# Skonfiguruj topor piglina:
+piglinAxe:
+  name: piglin-axe
+  item:
+    material: GOLDEN_AXE
+    item-meta:
+      display-name: '&#FF9C28&lT&#FFA132&lo&#FFA53C&lp&#FFAA46&ló&#FFAE4F&lr &#FFB763&lP&#FFBC6D&li&#FFC077&lg&#FFC581&ll&#FFC98A&li&#FFCE94&ln&#FFD29E&la'
+      lore:
+      - '&8✕ &7Po uderzeniu gracza spada na niego deszcz'
+      - '&8✕ &7piorunów oraz mamy szanse na zabranie'
+      - '&8✕ &7mu efektu &6odporności na ogień'
+  cmd: 1001
+  blockedRegions: []
+piglinAxeChance: 50
+
+# Skonfiguruj łuk teleportacji:
+teleportBow:
+  name: teleport-bow
+  item:
+    material: BOW
+    item-meta:
+      display-name: '&#576EFF&lʟ&#5D75FF&lᴜ&#627BFF&lᴋ &#6D89FF&lᴛ&#7390FF&lᴇ&#7996FF&lʟ&#7E9DFF&lᴇ&#84A4FF&lʀ&#89ABFF&lᴘ&#8FB1FF&lᴏ&#95B8FF&lᴛ&#9ABFFF&lᴀ&#A0C6FF&lᴄ&#A5CCFF&lᴊ&#ABD3FF&lɪ'
+      lore:
+      - ''
+      - '&8✕ &fStrzelając w wybrane miejsce, zostaniesz'
+      - '&8✕ &ftam &eprzeteleportowany natychmiastowo po doleceniu strzały'
+  cmd: 1002
+  blockedRegions: []
+
+# Skonfiguruj łuk uwiązania:
+blockBow:
+  name: block-bow
+  item:
+    material: BOW
+    item-meta:
+      display-name: '&#FF5799&lʟ&#FF64A1&lᴜ&#FF71A9&lᴋ &#FF8BB8&lᴜ&#FF98C0&lᴡ&#FFA5C8&lɪ&#FFB1D0&lę&#FFBED8&lᴢ&#FFCBE0&lɪ&#FFD8E7&lᴇ&#FFE5EF&lɴ&#FFF2F7&lɪ&#FFFFFF&lᴀ'
+      lore:
+      - ''
+      - '&8✕ &fStrzelacjąc w przeciwnika, &eprzeciągamy go &fdo siebie'
+      - '&8✕ &foraz uniemożliwiamy mu ucieczkę przez kilka sekund'
+  cmd: 1003
+  blockedRegions: []
+blockBowDuration:
+  seconds: 5
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj śnieżkę teleportacji:
+teleportSnowball:
+  name: teleport-snowball
+  item:
+    legacy: true
+    v: 4189
+    type: SNOWBALL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#7CA1FF&ls&#7FA5FF&lɴ&#81AAFF&lɪ&#84AEFF&lᴇ&#86B2FF&lż&#89B7FE&lᴋ&#8BBBFE&lᴀ
+        &#91C4FE&lᴛ&#93C8FE&lᴇ&#96CCFE&lʟ&#98D0FE&lᴇ&#9BD5FE&lᴘ&#9ED9FE&lᴏ&#A0DDFE&lʀ&#A3E2FD&lᴛ&#A5E6FD&lᴀ&#A8EAFD&lᴄ&#AAEFFD&lᴊ&#ADF3FD&lɪ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fRzucając nią w gracza mamy szansę na"]}'
+      - '{"text":"","extra":["&8✕ &fprzetelportowanie się do niego oraz &bzamrożenia
+        &fgracza"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot można trafić w &d&lᴍɪsᴛʏᴄᴢɴᴇᴊ sᴋʀᴢʏɴɪ"]}'
+  cmd: 1001
+  blockedRegions: []
+teleportSnowballChance: 50
+teleportSnowballEffect:
+  amplifier: 0
+  duration: 100
+  type: SLOW
+
+# Skonfiguruj smoczą siekiere:
+dragonAxe:
+  name: dragon-axe
+  item:
+    material: NETHERITE_AXE
+    item-meta:
+      display-name: '&#FF003E&ls&#F6033D&lᴍ&#EE063C&lᴏ&#E5093B&lᴄ&#DC0C3A&lᴢ&#D30F39&lᴀ
+        &#C21538&ls&#B91737&lɪ&#B11A36&lᴇ&#A81D35&lᴋ&#9F2034&lɪ&#962333&lᴇ&#8E2632&lʀ&#852931&lᴀ'
+      lore:
+      - ''
+      - '&8✕ &fKopiąc nią jest szansa na wydropienie &5&lSmoczych Odłamków'
+      - '&8✕ &fSiekierę można ulepszyć w &7&lKowadle'
+      - ''
+      - '&8✕ &7Przedmiot można trafić w &d&lᴍɪsᴛʏᴄᴢɴᴇᴊ sᴋʀᴢʏɴɪ'
+  cmd: 1001
+  blockedRegions: []
+dragonAxeChance: 5
+dragonShard:
+  legacy: true
+  v: 4189
+  type: PRISMARINE_SHARD
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"","extra":["&5&lSmoczy odłamek"]}'
+dragonShardCmd: 1001
+# Skonfiguruj buty sonica:
+sonicBoots:
+  name: sonic-boots
+  item:
+    material: DIAMOND_BOOTS
+    item-meta:
+      display-name: '&#7CCFFF&lʙ&#73CCFF&lᴜ&#6BC9FF&lᴛ&#62C5FF&lʏ &#51BFFF&ls&#48BCFF&lᴏ&#3FB9FF&lɴ&#36B5FF&lɪ&#2EB2FF&lᴄ&#25AFFF&lᴀ'
+      lore:
+      - ''
+      - '&8✕ &fSą to buty które nadają efekt &bSzybkości IV'
+      - '&8✕ &fprzez co stajesz się &7szybszy &fod innych graczy'
+      enchantments:
+        PROTECTION_ENVIRONMENTAL: 4
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj serce wardena:
+wardenHeart:
+  name: warden-heart
+  item:
+    legacy: true
+    v: 4189
+    type: FERMENTED_SPIDER_EYE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#2C7A5B&ls&#2B7762&lᴇ&#2B7569&lʀ&#2A7271&lᴄ&#297078&lᴇ
+        &#286B86&lᴡ&#27688D&lᴀ&#266594&lʀ&#25639C&lᴅ&#2560A3&lᴇ&#245EAA&lɴ&#235BB1&lᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo kliknieciu osoby wokół dostają &cefekt oślepienia"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot można trafić w &d&lᴍɪsᴛʏᴄᴢɴᴇᴊ sᴋʀᴢʏɴɪ"]}'
+  cmd: 1001
+  blockedRegions: []
+wardenHeartRadius: 6
+wardenHeartEffect:
+  amplifier: 0
+  duration: 80
+  type: BLINDNESS
+
+# Skonfiguruj granat uwiazania:
+blockGrenade:
+  name: block-grenade
+  item:
+    legacy: true
+    v: 4189
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":["&#D6005F&lɢ&#D60059&lʀ&#D60053&lᴀ&#D6004D&lɴ&#D60047&lᴀ&#D60041&lᴛ
+        &#D60035&lᴜ&#D60030&lᴡ&#D6002A&lɪ&#D60024&lę&#D6001E&lᴢ&#D60018&lɪ&#D60012&lᴇ&#D6000C&lɴ&#D60006&lɪ&#D60000&lᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo wyrzuceniu tworzy &7pułapkę &fz pajęczyn"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot można trafić w &d&lᴍɪsᴛʏᴄᴢɴᴇᴊ sᴋʀᴢʏɴɪ"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj granat odpychania:
+punchGrenade:
+  name: punch-grenade
+  item:
+    legacy: true
+    v: 4189
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":["&#E39400&lɢ&#E39200&lʀ&#E29100&lᴀ&#E28F00&lɴ&#E28D00&lᴀ&#E28B00&lᴛ
+        &#E18800&lᴏ&#E18600&lᴅ&#E18500&lᴇ&#E08300&lᴘ&#E08100&lᴄ&#E07F00&lʜ&#DF7E00&lɴ&#DF7C00&lɪ&#DF7A00&lᴇ&#DF7800&lᴄ&#DE7700&lɪ&#DE7500&lᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo wyrzuceniu &eodpycha &fwszystkich graczy wokół"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot można trafić w &d&lᴍɪsᴛʏᴄᴢɴᴇᴊ sᴋʀᴢʏɴɪ"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj lampion:
+lantern:
+  name: lantern
+  item:
+    legacy: true
+    v: 4189
+    type: LANTERN
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#B0001C&lʟ&#BD0A26&lᴀ&#CA1330&lᴍ&#D81D3B&lᴘ&#E52645&lɪ&#F2304F&lᴏ&#FF3959&lɴ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo użyciu utrzymujemy &cregenerację &fna kilka
+        sekund"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2023"]}'
+  cmd: 1001
+  blockedRegions: []
+lanternEffect:
+  amplifier: 2
+  duration: 200
+  type: REGENERATION
+
+# Skonfiguruj kieł wampira:
+vampireTooth:
+  name: vampire-tooth
+  item:
+    legacy: true
+    v: 4189
+    type: IRON_NUGGET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFC2CC&lᴋ&#F8B8C1&lɪ&#F1AEB6&lᴇ&#EAA3AB&lʟ
+        &#DC8F95&lᴡ&#D48589&lᴀ&#CD7B7E&lᴍ&#C67173&lᴘ&#BF6668&lɪ&#B85C5D&lʀ&#B15252&lᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo użyciu przez kilka sekund &cleczysz &fsię"]}'
+      - '{"text":"","extra":["&8✕ &fo &c25% obrażeń &fzadanych przeciwnikow"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2023"]}'
+  cmd: 1001
+  blockedRegions: []
+vampireToothDuration:
+  seconds: 8
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj harry potter wand:
+harryPotterWand:
+  name: harry-potter-wand
+  item:
+    legacy: true
+    v: 4189
+    type: END_ROD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#493FFF&lʀ&#5146F4&ló&#594DE9&lż&#6054DE&lᴅ&#685BD3&lż&#7062C8&lᴋ&#7869BC&lᴀ
+        &#8777A6&lʜ&#8F7E9B&lᴀ&#978590&lʀ&#9F8C85&lʀ&#A6937A&lᴇ&#AE9A6F&lɢ&#B6A164&lᴏ
+        &#C6AF4E&lᴘ&#CDB643&lᴏ&#D5BD37&lᴛ&#DDC42C&lᴛ&#E5CB21&lᴇ&#ECD216&lʀ&#F4D90B&lᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fAktywny czar: &7Wingardium Leviosa"]}'
+      - '{"text":"","extra":["&8✕ &fPo użyciu &eczaru&7, każdy gracz"]}'
+      - '{"text":"","extra":["&8✕ &fwokół otrzyma &b&nefekt oślepienia"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot można trafić w &d&lᴍɪsᴛʏᴄᴢɴᴇᴊ sᴋʀᴢʏɴɪ"]}'
+  cmd: 1002
+  blockedRegions: []
+harryPotterWandEffects:
+- amplifier: 1
+  duration: 200
+  type: LEVITATION
+- amplifier: 0
+  duration: 80
+  type: BLINDNESS
+harryPotterWandRadius: 7
+
+# Skonfiguruj lucky block:
+luckyBlock:
+  name: lucky-block
+  item:
+    legacy: true
+    v: 4189
+    type: SPONGE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&6&lLuckyBlock"]}'
+      lore:
+      - '{"text":"","extra":["&8× &#D2D2D2Postaw na ziemi, a wypadnie &4Wartościowy
+        item&#C4C1C1!"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj stat-track:
+statTrack:
+  name: stat-track
+  item:
+    legacy: true
+    v: 4189
+    type: NAUTILUS_SHELL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#A7DBFF&lK&#9DD3FF&lu&#92CAFF&lp&#88C2FF&lo&#7EBAFF&ln
+        &#69A9FF&ln&#5FA1FF&la &#4A90FF&ln&#4088FF&la&#3680FF&ld&#2B77FF&la&#216FFF&ln&#2B77FF&li&#3680FF&le
+        &#4A90FF&lS&#5599FF&lt&#5FA1FF&la&#69A9FF&lt&#73B1FF&lT&#7EBAFF&lr&#88C2FF&la&#92CAFF&lc&#9DD3FF&lk&#A7DBFF&la"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Użyj komendy &#4A90FF/galaxycode-minestar-stattrack&7, aby nadać"]}'
+      - '{"text":"","extra":["&8✕ &7stattrack na &#ECA7FFprzedmiot który trzymasz
+        &7w ręce. (narzędzie lub miecz)"]}'
+      - '{"text":"","extra":["&8✕ &7Pamiętaj, że musisz &#FF8787posiadać ten kupon
+        &7w ekwipunku, jest on &#FF8787jednorazowy&7."]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj lore stat-tracku:
+statTrackLore:
+- '&8✕ &6Aktualny statrack przedmiotu: &e{stat}'
+- ''
+
+# Skonfiguruj uczieczke ducha:
+ghostEscape:
+  name: ghost-escape
+  item:
+    legacy: true
+    v: 4189
+    type: PHANTOM_MEMBRANE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFFFFF&lᴜ&#F7F7F7&lᴄ&#EFEFEF&lɪ&#E7E7E7&lᴇ&#DEDEDE&lᴄ&#D6D6D6&lᴢ&#CECECE&lᴋ&#C6C6C6&lᴀ
+        &#C6C6C6&lᴅ&#C6C6C6&lᴜ&#C6C6C6&lᴄ&#C6C6C6&lʜ&#C6C6C6&lᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo użyciu, wszyscy gracze wokół"]}'
+      - '{"text":"","extra":["&8✕ &fzamieniają się w duchy na &75 &fsekund"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2023"]}'
+  cmd: 1002
+  blockedRegions: []
+ghostEscapeRadius: 7
+ghostEscapeEffect:
+  amplifier: 0
+  duration: 100
+  type: INVISIBILITY
+
+# Skonfiguruj mózg zombie:
+zombieBrain:
+  name: zombie-brain
+  item:
+    legacy: true
+    v: 4189
+    type: POPPED_CHORUS_FRUIT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#06AC1E&lᴍ&#38AB4B&ló&#6AA977&lᴢ&#9BA8A4&lɢ
+        &#FFA5FD&lᴢ&#FFA5FD&lᴏ&#FFA5FD&lᴍ&#FFA5FD&lʙ&#FFA5FD&lɪ&#FFA5FD&lᴇ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo użyciu, wszyscy &7gracze &fw obrębie"]}'
+      - '{"text":"","extra":["&8✕ &fkilku kratek otrzymują efekt &8spowolnienia"]}'
+      - '{"text":"","extra":["&8✕ &foraz efekt &enudności"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2023"]}'
+  cmd: 1002
+  blockedRegions: []
+zombieBrainRadius: 7
+zombieBrainEffects:
+- amplifier: 0
+  duration: 80
+  type: CONFUSION
+- amplifier: 1
+  duration: 200
+  type: SLOW
+
+# Skonfiguruj miotłe wiedźmy:
+witchBroom:
+  name: witch-broom
+  item:
+    legacy: true
+    v: 4189
+    type: IRON_NUGGET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#9502E0&lᴍ&#9002E0&lɪ&#8B02E0&lᴏ&#8602E0&lᴛ&#8002E0&lʟ&#7B02E0&lᴀ
+        &#7102E0&lᴡ&#7102E0&lɪ&#7102E0&lᴇ&#7102E0&lᴅ&#7102E0&lź&#7102E0&lᴍ&#7102E0&lʏ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo użyciu wystrzelasz &9perłe &fktórą"]}'
+      - '{"text":"","extra":["&8✕ &fdosiadasz po otrzymaniu &cobrażeń &fspadasz z
+        niej"]}'
+      - '{"text":"","extra":["&8✕ &fale również możesz z niej zejść kikając &7shift"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2023"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj miksture zamrożenia:
+freezePotion:
+  name: freeze-potion
+  item:
+    legacy: true
+    v: 4189
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":["&#02B3E0&lᴍ&#10B9E3&lɪ&#1FBEE7&lᴋ&#2DC4EA&ls&#3BCAEE&lᴛ&#4ACFF1&lᴜ&#58D5F5&lʀ&#66DBF8&lᴀ
+        &#83E6FF&lᴢ&#83E6FF&lᴀ&#83E6FF&lᴍ&#83E6FF&lʀ&#83E6FF&lᴏ&#83E6FF&lż&#83E6FF&lᴇ&#83E6FF&lɴ&#83E6FF&lɪ&#83E6FF&lᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo wypicu jej wszyscy gracze w"]}'
+      - '{"text":"","extra":["&8✕ &fobrębie kilku kratek &bzamarzają &fna kilka sekund"]}'
+  cmd: 1001
+  blockedRegions: []
+freezePotionRadius: 7
+
+# Skonfiguruj syrop miodowy:
+honeySyrup:
+  name: honey-syrup
+  item:
+    legacy: true
+    v: 4189
+    type: HONEY_BOTTLE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#02E035&ls&#1AE542&lʏ&#33EA4F&lʀ&#4BF05C&lᴏ&#63F569&lᴘ
+        &#94FF83&lᴍ&#94FF83&lɪ&#94FF83&lᴏ&#94FF83&lᴅ&#94FF83&lᴏ&#94FF83&lᴡ&#94FF83&lʏ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo wypicu &aregeneruje &fcałe zdrowie"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z &#FF9100&ls&#FF9B00&lᴛ&#FFA600&lᴀ&#FFB000&lʀ&#FFBA00&lᴇ&#FFC400&lɢ&#FFCF00&lᴏ
+        &#FFE300&lᴍ&#FFE300&lɪ&#FFE300&lɴ&#FFE300&lᴇ&#FFE300&ls&#FFE300&lᴛ&#FFE300&lᴀ&#FFE300&lʀ&#FFE300&lᴀ
+        2022"]}'
+  cmd: 1002
+  blockedRegions: []
+
+# Skonfiguruj super jabłko:
+superApple:
+  name: super-apple
+  item:
+    legacy: true
+    v: 4189
+    type: GOLDEN_APPLE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FF00F8&ls&#FF00D7&lᴜ&#FF00B7&lᴘ&#FF0096&lᴇ&#FF0075&lʀ
+        &#FF0034&lᴊ&#FF0034&lᴀ&#FF0034&lʙ&#FF0034&lʟ&#FF0034&lᴋ&#FF0034&lᴏ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo sporzyciu otrzymujesz efekt &cregeneracji IV
+        &fna 10 sekund"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z &#FF9100&ls&#FF9B00&lᴛ&#FFA600&lᴀ&#FFB000&lʀ&#FFBA00&lᴇ&#FFC400&lɢ&#FFCF00&lᴏ
+        &#FFE300&lᴍ&#FFE300&lɪ&#FFE300&lɴ&#FFE300&lᴇ&#FFE300&ls&#FFE300&lᴛ&#FFE300&lᴀ&#FFE300&lʀ&#FFE300&lᴀ
+        2022"]}'
+  cmd: 1001
+  blockedRegions: []
+superAppleEffect:
+  amplifier: 3
+  duration: 200
+  type: REGENERATION
+
+# Skonfiguruj nieskończoną wędkę:
+infinityRod:
+  name: infinity-rod
+  item:
+    material: FISHING_ROD
+    item-meta:
+      display-name: '&#00CEEA&lɴ&#00C9E0&lɪ&#00C4D6&lᴇ&#00BECD&ls&#00B9C3&lᴋ&#00B4B9&lᴏ&#00AFAF&lń&#00A9A6&lᴄ&#00A49C&lᴢ&#009F92&lᴏ&#009F92&lɴ&#009F92&lᴀ
+        &#009F92&lᴡ&#009F92&lę&#009F92&lᴅ&#009F92&lᴋ&#009F92&lᴀ'
+      lore:
+      - ''
+      - '&8✕ &fKiedy trafisz kogoś &9spławikiem &fmożesz go'
+      - '&8✕ &fprzyciągnąć do &bsiebie'
+  cmd: 1002
+  blockedRegions: []
+
+# Skonfiguruj księge zaklęć wiedzy:
+spellBook:
+  name: spell-book
+  item:
+    legacy: true
+    v: 4189
+    type: BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#AE0000&lᴋ&#9D1A07&ls&#8B330E&lɪ&#7A4D15&lᴇ&#68661C&lɢ&#578023&lᴀ
+        &#34B330&lᴢ&#23CC37&lᴀ&#11E63E&lᴋ&#00FF45&lʟ&#18F43D&lᴇ&#2FE936&lć &#5ED326&lᴡ&#76C71F&lɪ&#8DBC17&lᴇ&#A5B10F&lᴅ&#BCA608&lᴢ&#D49B00&lʏ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fKlikając prawy, mamy możliwość &eżucenia &fklątwy"]}'
+      - '{"text":"","extra":["&8✕ &ezatrucia &fna gracza w którego trafi &ewiązka"]}'
+      - '{"text":"","extra":["&8✕ &fżuconego czaru"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &6ʜᴀʟʟᴏᴡᴇᴇɴ 2023"]}'
+  cmd: 1001
+  blockedRegions: []
+spellBookEffect:
+  amplifier: 2
+  duration: 200
+  type: POISON
+spellBookRadius: 7
+
+# Skonfiguruj podmuch zmian:
+blastOfChange:
+  name: blast-of-change
+  item:
+    legacy: true
+    v: 4189
+    type: SNOWBALL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&b&lᴘᴏᴅᴍᴜᴄʜ ᴢᴍɪᴀɴʏ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fRzuć w gracza &b&lᴘᴏᴅᴍᴜᴄʜ ᴢᴍɪᴀɴʏ"]}'
+      - '{"text":"","extra":["&8✕ &faby zamienić się z &cgraczem &fmiejscem!"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj miotłe:
+broom:
+  name: broom
+  item:
+    legacy: true
+    v: 4189
+    type: STICK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&5&lᴍɪᴏᴛʟᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPoleć za pomocą &5&lᴍɪᴏᴛʟᴀ"]}'
+      - '{"text":"","extra":["&8✕ &fw wybrane mijsce do &d10 &fkratek"]}'
+  cmd: 1002
+  blockedRegions: []
+
+# Skonfiguruj zaklecie zycia:
+lifeSpell:
+  name: life-spell
+  item:
+    legacy: true
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":["&fᴢᴀᴋʟᴇᴄɪᴇ &c&lżʏᴄɪᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo nałożeniu &bzaklęcia &fna część"]}'
+      - '{"text":"","extra":["&8✕ &euzbrojenia &fdodaje ono &c2&4❤"]}'
+  cmd: 1006
+  blockedRegions: []
+lifeSpellLore:
+- '&7Życie I'
+
+# Skonfiguruj zaklecie zycia:
+speedSpell:
+  name: speed-spell
+  item:
+    legacy: true
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":["&fᴢᴀᴋʟᴇᴄɪᴇ &b&lsᴢʏʙᴋᴏśᴄɪ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo nałożeniu &bzaklęcia na część"]}'
+      - '{"text":"","extra":["&8✕ &euzbrojenia &fdodaje ono zwiększoną"]}'
+      - '{"text":"","extra":["&8✕ &9szybkość &fuderzeń na mieczu!"]}'
+  cmd: 1007
+  blockedRegions: []
+speedSpellLore:
+- '&7Szybkość I'
+
+# Skonfiguruj królicze uszy:
+bunnyEars:
+  name: bunny-ears
+  item:
+    legacy: true
+    v: 4189
+    type: RABBIT_FOOT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFF7E2ᴜ&#FEF8E5s&#FEF8E7ᴢ&#FDF9EAʏ &#FBFAEFᴋ&#FBFAF2ʀ&#FAFBF4ó&#F9FBF7ʟ&#F8FCFAɪ&#F8FCFCᴋ&#F7FDFFᴀ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo uderzeniu przeciwnika, zostaje on &eobrócony"]}'
+      - '{"text":"","extra":["&8✕ &fo &e180 stopni &foraz &aorzymuje blokadę skakania"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &4&lUwaga &cPrzedmiot jest jednorazowy"]}'
+      - '""'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &aᴡɪᴇʟᴋᴀɴᴏᴄɴᴇɢᴏ 2025"]}'
+  cmd: 1002
+  blockedRegions: []
+bunnyEarsDuration:
+  seconds: 10
+  minutes: 0
+  hours: 0
+  days: 0
+
+# Skonfiguruj totem absorpcji:
+absorptionTotem:
+  name: absorption-totem
+  item:
+    legacy: true
+    v: 4189
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#F2FF5F&lᴛ&#F2FF5F&lᴏ&#F2FF5F&lᴛ&#F2FF5F&lᴇ&#F2FF5F&lᴍ
+        &#F2FF5F&lᴀ&#F2FF5F&lʙ&#F2FF5F&ls&#F2FF5F&lᴏ&#F2FF5F&lʀ&#F2FF5F&lᴘ&#F2FF5F&lᴄ&#F2FF5F&lᴊ&#F2FF5F&lɪ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo &cstracie &ftotemu mamy &a50% szans"]}'
+      - '{"text":"","extra":["&8✕ &fna otrzymanie efektu &eabsorpcji 3"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj totem absorpcji:
+chanceTotem:
+  name: chance-totem
+  item:
+    legacy: true
+    v: 4189
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#5FFF75&lᴛ&#5FFF75&lᴏ&#5FFF75&lᴛ&#5FFF75&lᴇ&#5FFF75&lᴍ
+        &#5FFF75&ls&#5FFF75&lᴢ&#5FFF75&lᴀ&#5FFF75&lɴ&#5FFF75&ls&#5FFF75&lʏ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo &cstracie &ftotemu mamy &a25% szans&f, że"]}'
+      - '{"text":"","extra":["&8✕ &fwróci on do naszego ekwipunku!"]}'
+  cmd: 1002
+  blockedRegions: []
+
+# Skonfiguruj totem absorpcji:
+pushTotem:
+  name: push-totem
+  item:
+    legacy: true
+    v: 4189
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#98A0FF&lᴛ&#98A0FF&lᴏ&#98A0FF&lᴛ&#98A0FF&lᴇ&#98A0FF&lᴍ
+        &#98A0FF&lᴏ&#98A0FF&lᴅ&#98A0FF&lᴇ&#98A0FF&lᴘ&#98A0FF&lᴄ&#98A0FF&lʜ&#98A0FF&lę&#98A0FF&lᴄ&#98A0FF&lɪ&#98A0FF&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":["&8✕ &fPo &cstracie &ftotemu mamy &a25% szans&f,"]}'
+      - '{"text":"","extra":["&8✕ &fże &6odepchniemy &fwszystkich przeciwników dokoła
+        nas"]}'
+  cmd: 1003
+  blockedRegions: []
+
+# Skonfiguruj totem absorpcji:
+bananaPeel:
+  name: banana-peel
+  item:
+    legacy: true
+    v: 4189
+    type: YELLOW_DYE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFE000&ls&#FFDC00&lᴋ&#FFD800&ló&#FFD400&lʀ&#FFD000&lᴋ&#FFCC00&lᴀ
+        &#FFC400&lᴏ&#FFC100&lᴅ &#FFB900&lʙ&#FFB500&lᴀ&#FFB100&lɴ&#FFAD00&lᴀ&#FFA900&lɴ&#FFA500&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":[" "]}'
+      - '{"text":"","extra":["&8✕ &fPo uderzeniu przeciwnika, jego przedmioty"]}'
+      - '{"text":"","extra":["&8✕ &fw ekwipunku zostają &ewymieszane"]}'
+      - '{"text":"","extra":[" "]}'
+      - '{"text":"","extra":["&8✕ &4&lUwaga! &cPrzedmiot jest jednorazowy"]}'
+      - '{"text":"","extra":[" "]}'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2025"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj totem absorpcji:
+voodooDoll:
+  name: voodoo-doll
+  item:
+    legacy: true
+    v: 4189
+    type: RABBIT_HIDE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["&#FFFDF1&lʟ&#F4F3E7&lᴀ&#EAE8DE&lʟ&#DFDED4&lᴇ&#D5D3CB&lᴄ&#CAC9C1&lᴢ&#C0BEB8&lᴋ&#B5B4AE&lᴀ
+        &#A09F9B&lᴠ&#959591&lᴏ&#8B8A88&lᴏ&#80807E&lᴅ&#767575&lᴏ&#6B6B6B&lᴏ"]}'
+      lore:
+      - '{"text":"","extra":[" "]}'
+      - '{"text":"","extra":["&8✕ &fPo użyciu, przez kilka sekund zadajemy &cobrażenia"]}'
+      - '{"text":"","extra":["&8✕ &fkażdemu kto zdecyduje się nas uderzyć"]}'
+      - '{"text":"","extra":[" "]}'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2025"]}'
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj totem absorpcji:
+carousel:
+  name: carousel
+  item:
+    legacy: true
+    v: 4189
+    type: DAYLIGHT_DETECTOR
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"text":"","extra":["&#FF4444&lᴋ&#EF5F5B&lᴀ&#DF7972&lʀ&#CF9489&lᴜ&#BFAF9F&lᴢ&#AFCAB6&lᴇ&#9FE4CD&lʟ&#8FFFE4&lᴀ"]}'
+      lore:
+      - '{"text":"","extra":[" "]}'
+      - '{"text":"","extra":["&8✕ &fPo uderzeniu przeciwnika otrzymuje on efekt karuzeli,"]}'
+      - '{"text":"","extra":["&8✕ &fktóry będzie go obracał gdy tylko kogoś uderzy"]}'
+      - '{"text":"","extra":[" "]}'
+      - '{"text":"","extra":["&8✕ &7Przedmiot pochodzi z eventu &cᴅᴢɪᴇń ᴅᴢɪᴇᴄᴋᴀ 2025"]}'
+      blockMaterial: DAYLIGHT_DETECTOR
+  cmd: 1001
+  blockedRegions: []
+
+# Skonfiguruj esencje ognia:
+fireEssence:
+  name: fire-essence
+  item:
+    legacy: true
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":["&fᴢᴀᴋʟᴇᴄɪᴇ &b&lsᴢʏʙᴋᴏśᴄɪ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo nałożeniu &bzaklęcia na część"]}'
+      - '{"text":"","extra":["&8✕ &euzbrojenia &fdodaje ono zwiększoną"]}'
+      - '{"text":"","extra":["&8✕ &9szybkość &fuderzeń na mieczu!"]}'
+  cmd: 1001
+  blockedRegions: []
+fireEssenceLore:
+- ''
+- '&7Esencja ognia I'
+
+# Skonfiguruj esencje regeneracji:
+regenerationEssence:
+  name: regeneration-essence
+  item:
+    legacy: true
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":["&fᴢᴀᴋʟᴇᴄɪᴇ &b&lsᴢʏʙᴋᴏśᴄɪ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo nałożeniu &bzaklęcia na część"]}'
+      - '{"text":"","extra":["&8✕ &euzbrojenia &fdodaje ono zwiększoną"]}'
+      - '{"text":"","extra":["&8✕ &9szybkość &fuderzeń na mieczu!"]}'
+  cmd: 1002
+  blockedRegions: []
+regenerationEssenceLore:
+- ''
+- '&7Esencja regeneracji I'
+
+# Skonfiguruj esencje amortyzacji:
+depreciationEssence:
+  name: depreciation-essence
+  item:
+    legacy: true
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":["&fᴢᴀᴋʟᴇᴄɪᴇ &b&lsᴢʏʙᴋᴏśᴄɪ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo nałożeniu &bzaklęcia na część"]}'
+      - '{"text":"","extra":["&8✕ &euzbrojenia &fdodaje ono zwiększoną"]}'
+      - '{"text":"","extra":["&8✕ &9szybkość &fuderzeń na mieczu!"]}'
+  cmd: 1003
+  blockedRegions: []
+depreciationEssenceLore:
+- ''
+- '&7Esencja amortyzacji I'
+
+# Skonfiguruj esencje szybkość:
+speedEssence:
+  name: speed-essence
+  item:
+    legacy: true
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":["&fᴢᴀᴋʟᴇᴄɪᴇ &b&lsᴢʏʙᴋᴏśᴄɪ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo nałożeniu &bzaklęcia na część"]}'
+      - '{"text":"","extra":["&8✕ &euzbrojenia &fdodaje ono zwiększoną"]}'
+      - '{"text":"","extra":["&8✕ &9szybkość &fuderzeń na mieczu!"]}'
+  cmd: 1004
+  blockedRegions: []
+speedEssenceLore:
+- ''
+- '&7Esencja szybkość I'
+
+# Skonfiguruj esencje withera:
+witherEssence:
+  name: wither-essence
+  item:
+    legacy: true
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":["&fᴢᴀᴋʟᴇᴄɪᴇ &b&lsᴢʏʙᴋᴏśᴄɪ"]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["&8✕ &fPo nałożeniu &bzaklęcia na część"]}'
+      - '{"text":"","extra":["&8✕ &euzbrojenia &fdodaje ono zwiększoną"]}'
+      - '{"text":"","extra":["&8✕ &9szybkość &fuderzeń na mieczu!"]}'
+  cmd: 1005
+  blockedRegions: []
+witherEssenceLore:
+- ''
+- '&7Esencja withera I'
+noticeSeparator: ' &8:|: '
+
+# Skonfiguruj cooldowny:
+cooldowns:
+  amethyst-crystals:
+    seconds: 30
+  christmas-book:
+    seconds: 120
+  candy-bag:
+    seconds: 3
+  candy-cane:
+    seconds: 30
+  chocolate:
+    seconds: 30
+  christmas-potion:
+    seconds: 60
+  coffin:
+    seconds: 120
+  event-coin:
+    seconds: 3
+  black-elixir:
+    seconds: 180
+  flame:
+    seconds: 20
+  golden-rod:
+    seconds: 60
+  heart-absorber:
+    seconds: 90
+  big-heart-chest:
+    seconds: 3
+  kid-toy:
+    seconds: 30
+  knights-rose:
+    seconds: 0
+  love-letter:
+    seconds: 60
+  magic-cauldron:
+    seconds: 120
+  magic-marble:
+    seconds: 60
+  magic-mushroom:
+    seconds: 30
+  paper-feather:
+    seconds: 0
+  present:
+    seconds: 3
+  present-paper:
+    seconds: 60
+  pumpkin-bag:
+    seconds: 3
+  red-candy:
+    seconds: 30
+  sack:
+    seconds: 3
+  red-shovel:
+    seconds: 0
+  skeleton-bone:
+    seconds: 0
+  teddy-bear:
+    seconds: 0
+  witch-hat:
+    seconds: 0
+  witch-sword:
+    seconds: 0
+  witch-staff:
+    seconds: 90
+  wolfsbane:
+    seconds: 60
+  zombie-foot:
+    seconds: 30
+  zombie-head:
+    seconds: 90
+  basket:
+    seconds: 3
+  easter-basket:
+    seconds: 3
+  big-egg-orange:
+    seconds: 20
+  big-egg-red:
+    seconds: 20
+  big-egg-yellow:
+    seconds: 20
+  small-egg-orange:
+    seconds: 30
+  small-egg-red:
+    seconds: 30
+  small-egg-yellow:
+    seconds: 30
+  big-egg:
+    seconds: 20
+  small-egg:
+    seconds: 15
+  black-egg:
+    seconds: 45
+  chicken-egg:
+    seconds: 30
+  cracked-egg:
+    seconds: 20
+  brush:
+    seconds: 120
+  carrot-gold:
+    seconds: 90
+  carrot-red:
+    seconds: 90
+  carrot-bag:
+    seconds: 3
+  duster:
+    seconds: 45
+  egg-thrower:
+    seconds: 5
+  skull-potion:
+    seconds: 120
+  game-coin:
+    seconds: 3
+  coins:
+    seconds: 3
+  game-coin-pink:
+    seconds: 3
+  ticket-pink:
+    seconds: 3
+  ticket-yellow:
+    seconds: 3
+  teddy-big:
+    seconds: 0
+  teddy-lime:
+    seconds: 0
+  teddy-purple:
+    seconds: 0
+  teddy-red:
+    seconds: 0
+  teddy-medium:
+    seconds: 0
+  teddy-small:
+    seconds: 60
+  mole-hammer:
+    seconds: 0
+  white-potion:
+    seconds: 60
+  regeneration-totem:
+    seconds: 0
+  zombie-totem:
+    seconds: 0
+  strength-totem:
+    seconds: 0
+  speed-totem:
+    seconds: 0
+  bear-fur:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  cobweb-remover:
+    seconds: 5
+    minutes: 0
+    hours: 0
+    days: 0
+  hearth-absorption:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  bomb:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  dragon-firework:
+    seconds: 0
+    minutes: 0
+    hours: 0
+    days: 0
+  hedgehog-spikes:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  vampire-tooth:
+    seconds: 0
+    minutes: 3
+    hours: 0
+    days: 0
+  hook:
+    seconds: 30
+    minutes: 0
+    hours: 0
+    days: 0
+  skypvp-apple:
+    seconds: 0
+    minutes: 0
+    hours: 0
+    days: 0
+  pumpkin-grenade:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  love-for-dead:
+    seconds: 0
+    minutes: 1
+    hours: 0
+    days: 0
+  rubber:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  stick:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  pandora-box:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  teleport-bow:
+    seconds: 0
+    minutes: 3
+    hours: 0
+    days: 0
+  broom:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  ghost-escape:
+    seconds: 0
+    minutes: 3
+    hours: 0
+    days: 0
+  goat:
+    seconds: 30
+    minutes: 5
+    hours: 0
+    days: 0
+  teleport-snowball:
+    seconds: 0
+    minutes: 1
+    hours: 0
+    days: 0
+  regen-potion:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  trident-of-destroy:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  witch-wand:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  spell-book:
+    seconds: 0
+    minutes: 3
+    hours: 0
+    days: 0
+  piglin-axe:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  warden-heart:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  harry-potter-wand:
+    seconds: 0
+    minutes: 1
+    hours: 0
+    days: 0
+  curse-of-miner:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  santa-letters:
+    seconds: 0
+    minutes: 0
+    hours: 0
+    days: 0
+  voodoo-doll:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  magnifying-glass:
+    seconds: 0
+    minutes: 0
+    hours: 0
+    days: 0
+  witch-broom:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  block-grenade:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  carousel:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  zombie-brain:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  punch-grenade:
+    seconds: 0
+    minutes: 1
+    hours: 0
+    days: 0
+  sweet-apple:
+    seconds: 0
+    minutes: 0
+    hours: 0
+    days: 0
+  tornado:
+    seconds: 0
+    minutes: 1
+    hours: 0
+    days: 0
+  block-bow:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  escape-horus:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  lasso:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  freeze-potion:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  gingerbread:
+    seconds: 0
+    minutes: 0
+    hours: 0
+    days: 0
+  ice-wand:
+    seconds: 0
+    minutes: 5
+    hours: 0
+    days: 0
+  lantern:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  infinity-rod:
+    seconds: 0
+    minutes: 3
+    hours: 0
+    days: 0
+  golden-skull:
+    seconds: 0
+    minutes: 0
+    hours: 0
+    days: 0
+  yeti-eye:
+    seconds: 0
+    minutes: 5
+    hours: 0
+    days: 0
+  super-apple:
+    seconds: 0
+    minutes: 0
+    hours: 0
+    days: 0
+  poke-ball:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+  honey-syrup:
+    seconds: 0
+    minutes: 2
+    hours: 0
+    days: 0
+
+# Skonfiguruj wiadomość actionbar z cooldownami:
+cooldownNoticeFormat: '&f{name} &8(&f{time}&8)'
+cooldownNoticeNames:
+  bear-fur: '&#A9FFFD&ls&#ACFFFD&lɪ&#AFFFFD&lᴇ&#B2FFFD&lʀ&#B5FFFD&ls&#B8FFFD&lᴄ &#BFFFFE&lɴ&#C2FFFE&lɪ&#C5FFFE&lᴇ&#C8FFFE&lᴅ&#CBFFFE&lᴢ&#CEFFFE&lᴡ&#D1FFFE&lɪ&#D4FFFE&lᴇ&#D7FFFE&lᴅ&#DAFFFE&lᴢ&#DDFFFE&lɪ&#E0FFFE&lᴀ
+    &#E6FFFE&lᴘ&#EAFFFF&lᴏ&#EDFFFF&lʟ&#F0FFFF&lᴀ&#F3FFFF&lʀ&#F6FFFF&lɴ&#F9FFFF&lᴇ&#FCFFFF&lɢ&#FFFFFF&lᴏ'
+  cobweb-remover: '&6&lUsuwacz Pajęczyn'
+  hearth-absorption: '&#5A5A5A&lᴡ&#605459&lᴄ&#674D58&lʜ&#6D4756&lʟ&#734055&lᴀ&#7A3A54&lɴ&#803353&lɪ&#872D52&lᴀ&#8D2750&lᴄ&#93204F&lᴢ
+    &#A0134D&ls&#A60D4B&lᴇ&#AD064A&lʀ&#B30049&lᴄ'
+  bomb: '&#FFD747&lʙ&#F3D359&lᴏ&#E7CF6C&lᴍ&#DBCB7E&lʙ&#CFC791&lᴏ&#C3C4A3&lɴ&#B6C0B5&lɪ&#AABCC8&lᴇ&#9EB8DA&lʀ&#92B4ED&lᴋ&#86B0FF&lᴀ'
+  dragon-firework: '&#8300FF&lS&#8900FC&lm&#8F00F9&lo&#9500F5&lc&#9C00F2&lz&#A200EF&la
+    &#AE00E9&lF&#B400E6&la&#BA00E2&lj&#C000DF&le&#C600DC&lr&#CD00D9&lw&#D300D6&le&#D900D2&lr&#DF00CF&lk&#E500CC&la'
+  hedgehog-spikes: '&#D89D2B&lᴋ&#DCA63C&lᴏ&#E1AE4D&lʟ&#E5B75E&lᴄ&#E9C06F&lᴇ &#F2D190&lᴊ&#F6DAA1&lᴇ&#FBE2B2&lż&#FFEBC3&lᴀ'
+  vampire-tooth: '&#FFC2CC&lᴋ&#F8B8C1&lɪ&#F1AEB6&lᴇ&#EAA3AB&lʟ &#DC8F95&lᴡ&#D48589&lᴀ&#CD7B7E&lᴍ&#C67173&lᴘ&#BF6668&lɪ&#B85C5D&lʀ&#B15252&lᴀ'
+  hook: '&#FF5757&lH&#FF3A3A&la&#FF1C1C&lk'
+  skypvp-apple: '&#FF4BE2&ls&#FF54E3&lʟ&#FF5DE5&lᴏ&#FF65E6&lᴅ&#FF6EE8&lᴋ&#FF77E9&lɪ&#FF80EA&lᴇ
+    &#FF91ED&lᴊ&#FF9AEE&lᴀ&#FFA3F0&lʙ&#FFABF1&lʟ&#FFB4F3&lᴋ&#FFBDF4&lᴏ'
+  pumpkin-grenade: '&#FFAB57&lᴅ&#FCA752&lʏ&#F9A24C&lɴ&#F59E47&lɪ&#F29A41&lᴏ&#EF953C&lɢ&#EC9136&lʟ&#E88D31&lᴏ&#E5892C&lᴡ&#E28426&lʏ
+    &#DB7C1B&lɢ&#D87716&lʀ&#D57310&lᴀ&#D26F0B&lɴ&#CE6A05&lᴀ&#CB6600&lᴛ'
+  love-for-dead: '&#B5EFFF&lᴍ&#BAF0F3&lɪ&#BFF1E8&lʟ&#C4F2DC&lᴏ&#CAF4D1&ls&#CFF5C5&lᴄ
+    &#D9F7AE&lɴ&#DEF8A2&lᴀ &#E8FA8B&lᴢ&#EEFC80&lᴀ&#F3FD74&lʙ&#F8FE69&lᴏ&#FDFF5D&lᴊ'
+  rubber: '&#FF76C2&lɢ&#FF8ECD&lᴜ&#FFA6D8&lᴍ&#FFBEE2&lᴋ&#FFD6ED&lᴀ'
+  stick: '&#6D5D3F&lʀ&#837252&ló&#998765&lᴢ&#AE9B77&lɢ&#C4B08A&lᴀ'
+  pandora-box: '&#7F00BC&lᴘ&#870FC1&lᴜ&#8E1FC6&ls&#962ECB&lᴢ&#9D3ED1&lᴋ&#A54DD6&lᴀ
+    &#B46CE0&lᴘ&#BC7CE5&lᴀ&#C48BEA&lɴ&#CB9BF0&lᴅ&#D3AAF5&lᴏ&#DABAFA&lʀ&#E2C9FF&lʏ'
+  teleport-bow: '&#576EFF&lʟ&#5D75FF&lᴜ&#627BFF&lᴋ &#6D89FF&lᴛ&#7390FF&lᴇ&#7996FF&lʟ&#7E9DFF&lᴇ&#84A4FF&lʀ&#89ABFF&lᴘ&#8FB1FF&lᴏ&#95B8FF&lᴛ&#9ABFFF&lᴀ&#A0C6FF&lᴄ&#A5CCFF&lᴊ&#ABD3FF&lɪ'
+  broom: '&5&lᴍɪᴏᴛʟᴀ'
+  ghost-escape: '&#FFFFFF&lᴜ&#F7F7F7&lᴄ&#EFEFEF&lɪ&#E7E7E7&lᴇ&#DEDEDE&lᴄ&#D6D6D6&lᴢ&#CECECE&lᴋ&#C6C6C6&lᴀ
+    &#C6C6C6&lᴅ&#C6C6C6&lᴜ&#C6C6C6&lᴄ&#C6C6C6&lʜ&#C6C6C6&lᴀ'
+  goat: '&#FF2D00&lᴋ&#F63700&lᴏ&#EE4000&lᴢ&#E54A00&lᴀ'
+  teleport-snowball: '&#7CA1FF&ls&#7FA5FF&lɴ&#81AAFF&lɪ&#84AEFF&lᴇ&#86B2FF&lż&#89B7FE&lᴋ&#8BBBFE&lᴀ
+    &#91C4FE&lᴛ&#93C8FE&lᴇ&#96CCFE&lʟ&#98D0FE&lᴇ&#9BD5FE&lᴘ&#9ED9FE&lᴏ&#A0DDFE&lʀ&#A3E2FD&lᴛ&#A5E6FD&lᴀ&#A8EAFD&lᴄ&#AAEFFD&lᴊ&#ADF3FD&lɪ'
+  regen-potion: '&#FF51EA&lᴍ&#F755EB&lɪ&#F059EC&lᴋ&#E85DED&ls&#E061EE&lᴛ&#D964F0&lᴜ&#D168F1&lʀ&#C96CF2&lᴀ
+    &#BA74F4&lᴏ&#B278F5&lᴅ&#AA7CF6&lᴍ&#A380F7&lʟ&#9B84F8&lᴏ&#9388F9&lᴅ&#8C8BFB&lᴢ&#848FFC&lᴇ&#7C93FD&lɴ&#7597FE&lɪ&#6D9BFF&lᴀ'
+  trident-of-destroy: '&#3AB4FF&lᴛ&#3DB5FF&lʀ&#41B6FF&ló&#44B7FF&lᴊ&#48B7FF&lᴢ&#4BB8FF&lᴀ&#4FB9FF&lʙ
+    &#56BBFF&lᴢ&#59BCFF&lɴ&#5CBCFF&lɪ&#60BDFF&ls&#63BEFF&lᴢ&#67BFFF&lᴄ&#6AC0FF&lᴢ&#6EC1FF&lᴇ&#71C1FF&lɴ&#75C2FF&lɪ&#78C3FF&lᴀ'
+  witch-wand: '&#5B7FFF&lʀ&#5786F4&ló&#538DE9&lż&#4F93DE&lᴅ&#4C9AD3&lż&#48A1C8&lᴋ&#44A8BD&lᴀ
+    &#3CB5A8&lᴡ&#38BC9D&lɪ&#34C392&lᴇ&#31CA87&lᴅ&#2DD07C&lź&#29D771&lᴍ&#25DE66&lʏ'
+  spell-book: '&#AE0000&lᴋ&#9D1A07&ls&#8B330E&lɪ&#7A4D15&lᴇ&#68661C&lɢ&#578023&lᴀ
+    &#34B330&lᴢ&#23CC37&lᴀ&#11E63E&lᴋ&#00FF45&lʟ&#18F43D&lᴇ&#2FE936&lć &#5ED326&lᴡ&#76C71F&lɪ&#8DBC17&lᴇ&#A5B10F&lᴅ&#BCA608&lᴢ&#D49B00&lʏ'
+  piglin-axe: '&#FF9C28&lT&#FFA132&lo&#FFA53C&lp&#FFAA46&ló&#FFAE4F&lr &#FFB763&lP&#FFBC6D&li&#FFC077&lg&#FFC581&ll&#FFC98A&li&#FFCE94&ln&#FFD29E&la'
+  warden-heart: '&#2C7A5B&ls&#2B7762&lᴇ&#2B7569&lʀ&#2A7271&lᴄ&#297078&lᴇ &#286B86&lᴡ&#27688D&lᴀ&#266594&lʀ&#25639C&lᴅ&#2560A3&lᴇ&#245EAA&lɴ&#235BB1&lᴀ'
+  harry-potter-wand: '&#493FFF&lʀ&#5146F4&ló&#594DE9&lż&#6054DE&lᴅ&#685BD3&lż&#7062C8&lᴋ&#7869BC&lᴀ
+    &#8777A6&lʜ&#8F7E9B&lᴀ&#978590&lʀ&#9F8C85&lʀ&#A6937A&lᴇ&#AE9A6F&lɢ&#B6A164&lᴏ
+    &#C6AF4E&lᴘ&#CDB643&lᴏ&#D5BD37&lᴛ&#DDC42C&lᴛ&#E5CB21&lᴇ&#ECD216&lʀ&#F4D90B&lᴀ'
+  curse-of-miner: '&#00BC08&lᴋ&#0EBD16&lʟ&#1DBF24&lᴀ&#2BC031&lᴛ&#39C23F&lᴡ&#48C34D&lᴀ
+    &#64C668&lɢ&#72C876&ló&#81C984&lʀ&#8FCB92&lɴ&#9DCC9F&lɪ&#ACCEAD&lᴋ&#BACFBB&lᴀ'
+  santa-letters: '&#A9CAFF&lʟ&#AFC4FA&lɪ&#B4BFF4&ls&#BAB9EF&lᴛ &#C6AEE4&lᴅ&#CBA8DF&lᴏ
+    &#D79DD4&lᴍ&#DD98CE&lɪ&#E292C9&lᴋ&#E88CC4&lᴏ&#EE87BE&lʟ&#F481B9&lᴀ&#F97CB3&lᴊ&#FF76AE&lᴀ'
+  voodoo-doll: '&#FFFDF1&lʟ&#F4F3E7&lᴀ&#EAE8DE&lʟ&#DFDED4&lᴇ&#D5D3CB&lᴄ&#CAC9C1&lᴢ&#C0BEB8&lᴋ&#B5B4AE&lᴀ
+    &#A09F9B&lᴠ&#959591&lᴏ&#8B8A88&lᴏ&#80807E&lᴅ&#767575&lᴏ&#6B6B6B&lᴏ'
+  magnifying-glass: '&#F6FFC5&lʟ&#E4FFC9&lᴜ&#D3FFCD&lᴘ&#C1FFD1&lᴀ &#9EFFDA&lᴏ&#8DFFDE&lś&#7BFFE2&lᴡ&#69FFE6&lɪ&#58FFEA&lᴇ&#46FFEE&lᴄ&#35FFF3&lᴇ&#23FFF7&lɴ&#12FFFB&lɪ&#00FFFF&lᴀ'
+  witch-broom: '&#9502E0&lᴍ&#9002E0&lɪ&#8B02E0&lᴏ&#8602E0&lᴛ&#8002E0&lʟ&#7B02E0&lᴀ
+    &#7102E0&lᴡ&#7102E0&lɪ&#7102E0&lᴇ&#7102E0&lᴅ&#7102E0&lź&#7102E0&lᴍ&#7102E0&lʏ'
+  block-grenade: '&#D6005F&lɢ&#D60059&lʀ&#D60053&lᴀ&#D6004D&lɴ&#D60047&lᴀ&#D60041&lᴛ
+    &#D60035&lᴜ&#D60030&lᴡ&#D6002A&lɪ&#D60024&lę&#D6001E&lᴢ&#D60018&lɪ&#D60012&lᴇ&#D6000C&lɴ&#D60006&lɪ&#D60000&lᴀ'
+  carousel: '&#FF4444&lᴋ&#EF5F5B&lᴀ&#DF7972&lʀ&#CF9489&lᴜ&#BFAF9F&lᴢ&#AFCAB6&lᴇ&#9FE4CD&lʟ&#8FFFE4&lᴀ'
+  zombie-brain: '&#06AC1E&lᴍ&#38AB4B&ló&#6AA977&lᴢ&#9BA8A4&lɢ &#FFA5FD&lᴢ&#FFA5FD&lᴏ&#FFA5FD&lᴍ&#FFA5FD&lʙ&#FFA5FD&lɪ&#FFA5FD&lᴇ'
+  punch-grenade: '&#E39400&lɢ&#E39200&lʀ&#E29100&lᴀ&#E28F00&lɴ&#E28D00&lᴀ&#E28B00&lᴛ
+    &#E18800&lᴏ&#E18600&lᴅ&#E18500&lᴇ&#E08300&lᴘ&#E08100&lᴄ&#E07F00&lʜ&#DF7E00&lɴ&#DF7C00&lɪ&#DF7A00&lᴇ&#DF7800&lᴄ&#DE7700&lɪ&#DE7500&lᴀ'
+  sweet-apple: '&#FF4BE2&ls&#FF54E3&lʟ&#FF5DE5&lᴏ&#FF65E6&lᴅ&#FF6EE8&lᴋ&#FF77E9&lɪ&#FF80EA&lᴇ
+    &#FF91ED&lᴊ&#FF9AEE&lᴀ&#FFA3F0&lʙ&#FFABF1&lʟ&#FFB4F3&lᴋ&#FFBDF4&lᴏ'
+  tornado: '&#BC4FFF&lᴛ&#C059FF&lᴏ&#C362FF&lʀ&#C76CFF&lɴ&#CB75FF&lᴀ&#CE7FFF&lᴅ&#D288FF&lᴏ'
+  block-bow: '&#FF5799&lʟ&#FF64A1&lᴜ&#FF71A9&lᴋ &#FF8BB8&lᴜ&#FF98C0&lᴡ&#FFA5C8&lɪ&#FFB1D0&lę&#FFBED8&lᴢ&#FFCBE0&lɪ&#FFD8E7&lᴇ&#FFE5EF&lɴ&#FFF2F7&lɪ&#FFFFFF&lᴀ'
+  escape-horus: '&#FF8AF6&lᴄ&#FB8DF2&lʜ&#F78FEF&lᴏ&#F292EB&lʀ&#EE94E7&lᴜ&#EA97E4&ls
+    &#E29CDD&lᴜ&#DD9FD9&lᴄ&#D9A1D5&lɪ&#D5A4D2&lᴇ&#D1A6CE&lᴄ&#CCA9CA&lᴢ&#C8ABC7&lᴋ&#C4AEC3&lɪ'
+  lasso: '&#FFDC5F&lʟ&#FFD555&lᴀ&#FFCF4C&ls&#FFC842&ls&#FFC138&lᴏ'
+  freeze-potion: '&#02B3E0&lᴍ&#10B9E3&lɪ&#1FBEE7&lᴋ&#2DC4EA&ls&#3BCAEE&lᴛ&#4ACFF1&lᴜ&#58D5F5&lʀ&#66DBF8&lᴀ
+    &#83E6FF&lᴢ&#83E6FF&lᴀ&#83E6FF&lᴍ&#83E6FF&lʀ&#83E6FF&lᴏ&#83E6FF&lż&#83E6FF&lᴇ&#83E6FF&lɴ&#83E6FF&lɪ&#83E6FF&lᴀ'
+  gingerbread: '&#FFB763&lᴘ&#FFBE71&lɪ&#FFC47F&lᴇ&#FFCB8D&lʀ&#FFD19B&lɴ&#FFD8A9&lɪ&#FFDEB7&lᴋ'
+  ice-wand: '&#5790FF&lʟ&#6298F9&lᴏ&#6CA1F2&lᴅ&#77A9EC&lᴏ&#82B2E6&lᴡ&#8CBADF&lᴀ &#A2CBD3&lʀ&#ADD3CD&lᴏ&#B7DBC6&lᴢ&#C2E4C0&lᴅ&#CDECBA&lᴢ&#D7F5B3&lᴋ&#E2FDAD&lᴀ'
+  lantern: '&#B0001C&lʟ&#BD0A26&lᴀ&#CA1330&lᴍ&#D81D3B&lᴘ&#E52645&lɪ&#F2304F&lᴏ&#FF3959&lɴ'
+  infinity-rod: '&#00CEEA&lɴ&#00C9E0&lɪ&#00C4D6&lᴇ&#00BECD&ls&#00B9C3&lᴋ&#00B4B9&lᴏ&#00AFAF&lń&#00A9A6&lᴄ&#00A49C&lᴢ&#009F92&lᴏ&#009F92&lɴ&#009F92&lᴀ
+    &#009F92&lᴡ&#009F92&lę&#009F92&lᴅ&#009F92&lᴋ&#009F92&lᴀ'
+  golden-skull: '&#989000&lᴢ&#A19800&lʟ&#A9A000&lᴏ&#B2A900&lᴛ&#BAB100&lᴀ &#CCC100&lᴄ&#D4C900&lᴢ&#DDD100&lᴀ&#E5DA00&ls&#EEE200&lᴢ&#F6EA00&lᴋ&#FFF200&lᴀ'
+  yeti-eye: '&#E351FF&lᴏ&#C36AE4&lᴋ&#A283CA&lᴏ &#61B495&lʏ&#41CD7A&lᴇ&#20E660&lᴛ&#00FF45&lɪ'
+  super-apple: '&#FF00F8&ls&#FF00D7&lᴜ&#FF00B7&lᴘ&#FF0096&lᴇ&#FF0075&lʀ &#FF0034&lᴊ&#FF0034&lᴀ&#FF0034&lʙ&#FF0034&lʟ&#FF0034&lᴋ&#FF0034&lᴏ'
+  poke-ball: '&c&lᴘᴏᴋᴇ&f&lʙᴀʟʟ'
+  honey-syrup: '&#02E035&ls&#1AE542&lʏ&#33EA4F&lʀ&#4BF05C&lᴏ&#63F569&lᴘ &#94FF83&lᴍ&#94FF83&lɪ&#94FF83&lᴏ&#94FF83&lᴅ&#94FF83&lᴏ&#94FF83&lᴡ&#94FF83&lʏ'
+
+# Skonfiguruj wiadomość actionbar z trwającymi przedmiotami:
+durationNoticeFormat: '&f{name} &8(&7do końca: &f{time}&8)'
+durationNoticeNames:
+  voodoo-doll: '&#FFFDF1&lʟ&#F4F3E7&lᴀ&#EAE8DE&lʟ&#DFDED4&lᴇ&#D5D3CB&lᴄ&#CAC9C1&lᴢ&#C0BEB8&lᴋ&#B5B4AE&lᴀ
+    &#A09F9B&lᴠ&#959591&lᴏ&#8B8A88&lᴏ&#80807E&lᴅ&#767575&lᴏ&#6B6B6B&lᴏ'
+  bear-fur: '&#A9FFFD&ls&#ACFFFD&lɪ&#AFFFFD&lᴇ&#B2FFFD&lʀ&#B5FFFD&ls&#B8FFFD&lᴄ &#BFFFFE&lɴ&#C2FFFE&lɪ&#C5FFFE&lᴇ&#C8FFFE&lᴅ&#CBFFFE&lᴢ&#CEFFFE&lᴡ&#D1FFFE&lɪ&#D4FFFE&lᴇ&#D7FFFE&lᴅ&#DAFFFE&lᴢ&#DDFFFE&lɪ&#E0FFFE&lᴀ
+    &#E6FFFE&lᴘ&#EAFFFF&lᴏ&#EDFFFF&lʟ&#F0FFFF&lᴀ&#F3FFFF&lʀ&#F6FFFF&lɴ&#F9FFFF&lᴇ&#FCFFFF&lɢ&#FFFFFF&lᴏ'
+  pumpkin-grenade: '&#FFAB57&lᴅ&#FCA651&lʏ&#F8A24B&lɴ&#F59D46&lɪ&#F19940&lᴏ&#EE943A&lʟ&#EA8F34&lᴏ&#E78B2E&lᴡ&#E38629&lʏ
+    &#DC7D1D&lɢ&#D97817&lʀ&#D57411&lᴀ&#D26F0C&lɴ&#CE6B06&lᴀ&#CB6600&lᴛ'
+  block-bow: '&#FF5799&lʟ&#FF64A1&lᴜ&#FF71A9&lᴋ &#FF8BB8&lᴜ&#FF98C0&lᴡ&#FFA5C8&lɪ&#FFB1D0&lę&#FFBED8&lᴢ&#FFCBE0&lɪ&#FFD8E7&lᴇ&#FFE5EF&lɴ&#FFF2F7&lɪ&#FFFFFF&lᴀ'
+  lasso: '&#FFDC5F&lʟ&#FFD555&lᴀ&#FFCF4C&ls&#FFC842&ls&#FFC138&lᴏ'
+  yeti-eye: '&#E351FF&lᴏ&#C36AE4&lᴋ&#A283CA&lᴏ &#61B495&lʏ&#41CD7A&lᴇ&#20E660&lᴛ&#00FF45&lɪ'
+  hearth-absorption: '&#5A5A5A&lᴡ&#605459&lᴄ&#674D58&lʜ&#6D4756&lʟ&#734055&lᴀ&#7A3A54&lɴ&#803353&lɪ&#872D52&lᴀ&#8D2750&lᴄ&#93204F&lᴢ
+    &#A0134D&ls&#A60D4B&lᴇ&#AD064A&lʀ&#B30049&lᴄ'
+  stick: '&#6D5D3F&lʀ&#837252&ló&#998765&lᴢ&#AE9B77&lɢ&#C4B08A&lᴀ'
+  bomb: '&#FFD747&lʙ&#F3D359&lᴏ&#E7CF6C&lᴍ&#DBCB7E&lʙ&#CFC791&lᴏ&#C3C4A3&lɴ&#B6C0B5&lɪ&#AABCC8&lᴇ&#9EB8DA&lʀ&#92B4ED&lᴋ&#86B0FF&lᴀ'
+  carousel: '&#FF4444&lᴋ&#EF5F5B&lᴀ&#DF7972&lʀ&#CF9489&lᴜ&#BFAF9F&lᴢ&#AFCAB6&lᴇ&#9FE4CD&lʟ&#8FFFE4&lᴀ'
+  curse-of-miner: '&#00BC08&lᴋ&#0EBD16&lʟ&#1DBF24&lᴀ&#2BC031&lᴛ&#39C23F&lᴡ&#48C34D&lᴀ
+    &#64C668&lɢ&#72C876&ló&#81C984&lʀ&#8FCB92&lɴ&#9DCC9F&lɪ&#ACCEAD&lᴋ&#BACFBB&lᴀ'
+  hedgehog-spikes: '&#D89D2B&lᴋ&#DCA63C&lᴏ&#E1AE4D&lʟ&#E5B75E&lᴄ&#E9C06F&lᴇ &#F2D190&lᴊ&#F6DAA1&lᴇ&#FBE2B2&lż&#FFEBC3&lᴀ'
+
+# Skonfiguruj efekty dla itemów w off-handzie:
+offHandItemsEffects:
+  sugar-cane:
+  - amplifier: 0
+    duration: 100
+    type: SATURATION
+
+# Skonfiguruj atrybuty dla itemów w off-handzie:
+offHandItemsAttributes:
+  sugar-cane:
+    MAX_HEALTH: 10
+
+# Skonfiguruj efekty dla napierśników:
+chestplateItemsEffects:
+  space-chestplate:
+  - amplifier: 1
+    duration: 100
+    type: INCREASE_DAMAGE
+  - amplifier: 0
+    duration: 100
+    type: SPEED
+  gold-space-chestplate:
+  - amplifier: 1
+    duration: 100
+    type: INCREASE_DAMAGE
+  - amplifier: 0
+    duration: 100
+    type: SPEED
+
+# Skonfiguruj efekty dla butów:
+bootsItemsEffects:
+  sonic-boots:
+  - amplifier: 3
+    duration: 100
+    type: SPEED
+
+# Skonfiguruj dodatkowy lore potek:
+potionAdditionalLore:
+- ''
+- '&7Czas do końca: &f{time}'
+
+# Skonfiguruj zablokowane materialy:
+potionsBlockedMaterials:
+- STONE
+
+# Skonfiguruj potki:
+potionList:
+  durability-medium-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&b&lѕʀᴇᴅɴɪ ᴇʟɪᴋѕɪʀ ᴡʏᴛʀᴢʏᴍᴀʟᴏѕᴄɪ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &bBlokujesz &f3% &buderzeń od innych
+          graczy"]}'
+    cmd: 1009
+    size: MEDIUM
+    type: DURABILITY
+    power: 3.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  memory-small-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&e&lᴍᴀʟʏ ᴇʟɪᴋѕɪʀ ᴘᴀᴍɪᴇᴄɪ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &eZachowujesz o &f5% &ewięcej &6przedmiotów
+          po śmierci"]}'
+    cmd: 1011
+    size: SMALL
+    type: MEMORY
+    power: 5.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  health-big-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&a&lᴏɢʀᴏᴍɴʏ ᴇʟɪᴋѕɪʀ ᴢʏᴄɪᴀ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &aPowiększa twoje maksymalne życie
+          o &f2&c❤"]}'
+    cmd: 1004
+    size: BIG
+    type: HEALTH
+    power: 2.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  strength-big-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&c&lᴏɢʀᴏᴍɴʏ ᴇʟɪᴋѕɪʀ ѕɪʟʏ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &cZadajesz większe obrażenia o &f4&c⚔"]}'
+    cmd: 1007
+    size: BIG
+    type: STRENGTH
+    power: 4.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  memory-big-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&e&lᴏɢʀᴏᴍɴʏ ᴇʟɪᴋѕɪʀ ᴘᴀᴍɪᴇᴄɪ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &eZachowujesz o &f25% &ewięcej &6przedmiotów
+          po śmierci"]}'
+    cmd: 1013
+    size: BIG
+    type: MEMORY
+    power: 25.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  health-small-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&a&lᴍᴀʟʏ ᴇʟɪᴋѕɪʀ ᴢʏᴄɪᴀ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &aPowiększa twoje maksymalne życie
+          o &f0.5&c❤"]}'
+    cmd: 1002
+    size: SMALL
+    type: HEALTH
+    power: 0.5
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  lucky-medium-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&d&lѕʀᴇᴅɴɪ ᴇʟɪᴋѕɪʀ ѕᴢᴄᴢᴇѕᴄɪᴀ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &dPosiadasz o &f25% &dwiększy drop
+          z &5generatorów"]}'
+    cmd: 1015
+    size: MEDIUM
+    type: LUCKY
+    power: 25.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  strength-medium-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&c&lѕʀᴇᴅɴɪ ᴇʟɪᴋѕɪʀ ѕɪʟʏ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &cZadajesz większe obrażenia o &f2&c⚔"]}'
+    cmd: 1006
+    size: MEDIUM
+    type: STRENGTH
+    power: 2.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  memory-medium-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&e&lѕʀᴇᴅɴɪ ᴇʟɪᴋѕɪʀ ᴘᴀᴍɪᴇᴄɪ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &eZachowujesz o &f12% &ewięcej &6przedmiotów
+          po śmierci"]}'
+    cmd: 1012
+    size: MEDIUM
+    type: MEMORY
+    power: 12.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  lucky-small-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&d&lᴍᴀʟʏ ᴇʟɪᴋѕɪʀ ѕᴢᴄᴢᴇѕᴄɪᴀ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &dPosiadasz o &f15% &dwiększy drop
+          z &5generatorów"]}'
+    cmd: 1014
+    size: SMALL
+    type: LUCKY
+    power: 15.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  lucky-big-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&d&lᴏɢʀᴏᴍɴʏ ᴇʟɪᴋѕɪʀ ѕᴢᴄᴢᴇѕᴄɪᴀ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &dPosiadasz o &f50% &dwiększy drop
+          z &5generatorów"]}'
+    cmd: 1016
+    size: BIG
+    type: LUCKY
+    power: 50.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  durability-small-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&b&lᴍᴀʟʏ ᴇʟɪᴋѕɪʀ ᴡʏᴛʀᴢʏᴍᴀʟᴏѕᴄɪ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &bBlokujesz &f2% &buderzeń od innych
+          graczy"]}'
+    cmd: 1008
+    size: SMALL
+    type: DURABILITY
+    power: 2.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 4
+  strength-small-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&c&lᴍᴀʟʏ ᴇʟɪᴋѕɪʀ ѕɪʟʏ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &cZadajesz większe obrażenia o &f1&c⚔"]}'
+    cmd: 1005
+    size: SMALL
+    type: STRENGTH
+    power: 1.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  health-medium-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&a&lѕʀᴇᴅɴɪ ᴇʟɪᴋѕɪʀ ᴢʏᴄɪᴀ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &aPowiększa twoje maksymalne życie
+          o &f1&c❤"]}'
+    cmd: 1003
+    size: MEDIUM
+    type: HEALTH
+    power: 1.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+  durability-big-potion:
+    item:
+      legacy: true
+      v: 4189
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: '{"text":"","extra":["&b&lᴏɢʀᴏᴍɴʏ ᴇʟɪᴋѕɪʀ ᴡʏᴛʀᴢʏᴍᴀʟᴏѕᴄɪ"]}'
+        lore:
+        - '{"text":"","extra":["&8✕ &7Czas trwania: &f14 dni"]}'
+        - '{"text":"","extra":["&8✕ &7Po użyciu: &bBlokujesz &f6% &buderzeń od innych
+          graczy"]}'
+    cmd: 1010
+    size: BIG
+    type: DURABILITY
+    power: 6.0
+    time:
+      seconds: 0
+      minutes: 0
+      hours: 0
+      days: 14
+
+# Skonfiguruj dane dla bazy danych:
+storageConfig:
+  # Dostępne typy bazy danych: FLAT, MONGO, MYSQL
+  backend: FLAT
+  # Prefix dla bazy danych:
+  prefix: galaxycodeminestaritems
+  # FLAT   : zostaw puste pole
+  # MONGO  : mongodb://localhost:27017/db
+  # MYSQL  : jdbc:mysql://localhost:3306/db?user=root&password=1234
+  uri: ''
+
+# Region, w ktorym mozna strzelac lukiem kupidyna:
+cupidBowRegion: event
+
+# Eventowki. ability: USE/HEAL/AREA/PUSH/PULL/TARGET/DASH/LEAP/THROW/LOOT/HELD/MELEE/TOTEM
+# effects: nazwa:sekundy:poziom ; cooldowny w sekcji cooldowns
+eventItems:
+  amethyst-crystals:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lKryształy Ametystu'
+        lore:
+        - '&8✕ &fDaje szczęście i noktowizję na 60s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1101
+    ability: USE
+    effects:
+    - luck:60:2
+    - night_vision:60:1
+    consume: true
+  christmas-book:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lŚwiąteczna Księga'
+        lore:
+        - '&8✕ &fSiła i szybkość na 15s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1102
+    ability: USE
+    effects:
+    - strength:15:1
+    - speed:15:1
+  candy-bag:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lTorba Cukierków'
+        lore:
+        - '&8✕ &fWypada losowy słodycz'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1103
+    ability: LOOT
+    consume: true
+    pool:
+    - chocolate
+    - candy-cane
+    - red-candy
+    - small-egg
+    - chicken-egg
+  candy-cane:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lŚwiąteczna Laska'
+        lore:
+        - '&8✕ &fSzybkość II na 15s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1104
+    ability: USE
+    effects:
+    - speed:15:2
+    consume: true
+  chocolate:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lCzekoladka'
+        lore:
+        - '&8✕ &fLeczy 4 serca'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1105
+    ability: HEAL
+    power: 4
+    consume: true
+  christmas-potion:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lŚwiąteczna Mikstura'
+        lore:
+        - '&8✕ &fRegeneracja II i odporność na 20s'
+        - '&8✕ &7Lewy lub prawy klik'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1106
+    ability: USE
+    effects:
+    - regeneration:20:2
+    - resistance:20:1
+    consume: true
+    drink: true
+  coffin:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lTrumna'
+        lore:
+        - '&8✕ &fSpowolnienie i ciemność dla graczy obok'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1107
+    ability: AREA
+    effects:
+    - slowness:6:3
+    - darkness:6:1
+    radius: 6
+  event-coin:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMoneta Eventowa'
+        lore:
+        - '&8✕ &fLosowa nagroda za monetę'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1108
+    ability: LOOT
+    consume: true
+    pool:
+    - teddy-small
+    - teddy-medium
+    - kid-toy
+    - game-coin
+    - brush
+    - basket
+  black-elixir:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lCzarny Eliksir'
+        lore:
+        - '&8✕ &fSiła II na 30s, ale spowolnienie'
+        - '&8✕ &7Lewy lub prawy klik'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1109
+    ability: USE
+    effects:
+    - strength:30:2
+    - slowness:30:1
+    consume: true
+    drink: true
+  flame:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lPłomień'
+        lore:
+        - '&8✕ &fRzucony płomień spowalnia i osłabia'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1110
+    ability: THROW
+    effects:
+    - slowness:5:2
+    - weakness:5:1
+    consume: true
+    power: 1.2
+  golden-rod:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lZłota Wędka'
+        lore:
+        - '&8✕ &fPrzyciąga gracza, na którego patrzysz'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1111
+    ability: TARGET
+    radius: 15
+    pull: true
+  heart-absorber:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lPochłaniacz Serc'
+        lore:
+        - '&8✕ &fWysysa siły: wither i osłabienie celu'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1112
+    ability: TARGET
+    effects:
+    - wither:5:2
+    - weakness:8:1
+    radius: 8
+  big-heart-chest:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDuża Skrzynia Serc'
+        lore:
+        - '&8✕ &fWypada serce lub słodycze'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1113
+    ability: LOOT
+    consume: true
+    pool:
+    - heart
+    - chocolate
+    - candy-cane
+    - red-candy
+    - small-egg
+    - chicken-egg
+  kid-toy:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lZabawka'
+        lore:
+        - '&8✕ &fWyskakujesz w górę'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1114
+    ability: LEAP
+    power: 1.2
+  knights-rose:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lRóża Rycerza'
+        lore:
+        - '&8✕ &f25% szans na osłabienie przeciwnika'
+        - '&8✕ &7Uderz gracza'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1115
+    ability: MELEE
+    effects:
+    - weakness:5:1
+    chance: 25
+  love-letter:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lList Miłosny'
+        lore:
+        - '&8✕ &fCel świeci i jest spowolniony'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1116
+    ability: TARGET
+    effects:
+    - glowing:15:1
+    - slowness:4:2
+    radius: 25
+  magic-cauldron:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMagiczny Kociołek'
+        lore:
+        - '&8✕ &fZatruwa i oślepia graczy obok'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1117
+    ability: AREA
+    effects:
+    - poison:6:2
+    - nausea:8:1
+    radius: 5
+  magic-marble:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMagiczna Kula'
+        lore:
+        - '&8✕ &fWszyscy w pobliżu zaczynają świecić'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1118
+    ability: AREA
+    effects:
+    - glowing:15:1
+    radius: 25
+  magic-mushroom:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMagiczny Grzyb'
+        lore:
+        - '&8✕ &fSkok III i wolne spadanie na 20s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1119
+    ability: USE
+    effects:
+    - jump_boost:20:3
+    - slow_falling:20:1
+    consume: true
+  paper-feather:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lPióro'
+        lore:
+        - '&8✕ &fTrzymane w ręce: wolne spadanie'
+        - '&8✕ &7Działa w ręce lub drugiej ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1120
+    ability: HELD
+    effects:
+    - slow_falling:3:1
+  present:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lUpominek'
+        lore:
+        - '&8✕ &fLosowy upominek'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1121
+    ability: LOOT
+    consume: true
+    pool:
+    - teddy-small
+    - teddy-medium
+    - kid-toy
+    - game-coin
+    - brush
+    - basket
+  present-paper:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lPapier Prezentowy'
+        lore:
+        - '&8✕ &fKonfetti oślepia graczy obok'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1122
+    ability: AREA
+    effects:
+    - blindness:4:1
+    radius: 5
+  pumpkin-bag:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDyniowa Torba'
+        lore:
+        - '&8✕ &fDyniowe skarby'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1123
+    ability: LOOT
+    consume: true
+    pool:
+    - red-candy
+    - skull-potion
+    - zombie-head
+    - witch-hat
+  red-candy:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lCzerwony Cukierek'
+        lore:
+        - '&8✕ &fRegeneracja II na 8s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1124
+    ability: USE
+    effects:
+    - regeneration:8:2
+    consume: true
+  sack:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lWorek'
+        lore:
+        - '&8✕ &fLosowa zawartość worka'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1125
+    ability: LOOT
+    consume: true
+    pool:
+    - game-coin
+    - coins
+    - ticket-yellow
+    - teddy-small
+    - carrot-bag
+  red-shovel:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lCzerwona Łopata'
+        lore:
+        - '&8✕ &f30% szans na zmęczenie kopania'
+        - '&8✕ &7Uderz gracza'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1126
+    ability: MELEE
+    effects:
+    - mining_fatigue:8:2
+    chance: 30
+  skeleton-bone:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lKość Szkieleta'
+        lore:
+        - '&8✕ &f20% szans na wither'
+        - '&8✕ &7Uderz gracza'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1127
+    ability: MELEE
+    effects:
+    - wither:4:1
+    chance: 20
+  teddy-bear:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lWalentynkowy Miś'
+        lore:
+        - '&8✕ &fTrzymane w ręce: regeneracja'
+        - '&8✕ &7Działa w ręce lub drugiej ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1129
+    ability: HELD
+    effects:
+    - regeneration:3:1
+  witch-hat:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lKapelusz Czarownicy'
+        lore:
+        - '&8✕ &fTrzymane w ręce: noktowizja'
+        - '&8✕ &7Działa w ręce lub drugiej ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1130
+    ability: HELD
+    effects:
+    - night_vision:13:1
+  witch-sword:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMiecz Czarownicy'
+        lore:
+        - '&8✕ &f20% szans na truciznę'
+        - '&8✕ &7Uderz gracza'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1131
+    ability: MELEE
+    effects:
+    - poison:5:2
+    chance: 20
+  witch-staff:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lKostur Czarownicy'
+        lore:
+        - '&8✕ &fUnosi cel w powietrze'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1132
+    ability: TARGET
+    effects:
+    - levitation:3:2
+    radius: 12
+  wolfsbane:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lTojad'
+        lore:
+        - '&8✕ &fTrucizna dla graczy obok'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1133
+    ability: AREA
+    effects:
+    - poison:6:1
+    radius: 5
+  zombie-foot:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lStopa Zombie'
+        lore:
+        - '&8✕ &fSzarża do przodu'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1134
+    ability: DASH
+    power: 1.6
+  zombie-head:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lGłowa Zombie'
+        lore:
+        - '&8✕ &fGłód i osłabienie dla graczy obok'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1135
+    ability: AREA
+    effects:
+    - hunger:10:3
+    - weakness:6:1
+    radius: 6
+  basket:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lKoszyk'
+        lore:
+        - '&8✕ &fLosowe jajko lub pisanka'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1136
+    ability: LOOT
+    consume: true
+    pool:
+    - big-egg
+    - small-egg
+    - chicken-egg
+    - small-egg-red
+    - small-egg-orange
+    - small-egg-yellow
+  easter-basket:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lKoszyk Wielkanocny'
+        lore:
+        - '&8✕ &fLosowa wielkanocna nagroda'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1137
+    ability: LOOT
+    consume: true
+    pool:
+    - big-egg-red
+    - big-egg-orange
+    - big-egg-yellow
+    - egg-thrower
+    - carrot-gold
+  big-egg-orange:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDuża Pomarańczowa Pisanka'
+        lore:
+        - '&8✕ &fRzut: odrzuca trafionego'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1138
+    ability: THROW
+    consume: true
+    power: 1.8
+  big-egg-red:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDuża Czerwona Pisanka'
+        lore:
+        - '&8✕ &fRzut: trucizna na trafionym'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1139
+    ability: THROW
+    effects:
+    - poison:5:1
+    consume: true
+  big-egg-yellow:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDuża Żółta Pisanka'
+        lore:
+        - '&8✕ &fRzut: trafiony świeci'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1140
+    ability: THROW
+    effects:
+    - glowing:15:1
+    consume: true
+  small-egg-orange:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMała Pomarańczowa Pisanka'
+        lore:
+        - '&8✕ &fSzybkość na 20s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1141
+    ability: USE
+    effects:
+    - speed:20:1
+    consume: true
+  small-egg-red:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMała Czerwona Pisanka'
+        lore:
+        - '&8✕ &fSiła na 10s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1142
+    ability: USE
+    effects:
+    - strength:10:1
+    consume: true
+  small-egg-yellow:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMała Żółta Pisanka'
+        lore:
+        - '&8✕ &fSkok II na 20s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1143
+    ability: USE
+    effects:
+    - jump_boost:20:2
+    consume: true
+  big-egg:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDuże Jajko'
+        lore:
+        - '&8✕ &fRzut: spowalnia trafionego'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1144
+    ability: THROW
+    effects:
+    - slowness:5:2
+    consume: true
+  small-egg:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMałe Jajko'
+        lore:
+        - '&8✕ &fLeczy 2 serca'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1145
+    ability: HEAL
+    power: 2
+    consume: true
+  black-egg:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lCzarne Jajko'
+        lore:
+        - '&8✕ &fRzut: oślepia trafionego'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1146
+    ability: THROW
+    effects:
+    - blindness:5:1
+    consume: true
+  chicken-egg:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lJajko z Kurczakiem'
+        lore:
+        - '&8✕ &fWolne spadanie na 20s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1147
+    ability: USE
+    effects:
+    - slow_falling:20:1
+    consume: true
+  cracked-egg:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lPęknięte Jajko'
+        lore:
+        - '&8✕ &fRzut: mdłości u trafionego'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1148
+    ability: THROW
+    effects:
+    - nausea:8:1
+    consume: true
+  brush:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lPędzel'
+        lore:
+        - '&8✕ &fZnikasz na 6s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1149
+    ability: USE
+    effects:
+    - invisibility:6:1
+  carrot-gold:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lWielkanocna Marchewka'
+        lore:
+        - '&8✕ &fNoktowizja i absorpcja na 30s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1150
+    ability: USE
+    effects:
+    - night_vision:30:1
+    - absorption:30:2
+    consume: true
+  carrot-red:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lCzerwona Marchewka'
+        lore:
+        - '&8✕ &fSiła na 15s'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1151
+    ability: USE
+    effects:
+    - strength:15:1
+    consume: true
+  carrot-bag:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lWorek Marchewek'
+        lore:
+        - '&8✕ &fWypada marchewka'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1152
+    ability: LOOT
+    consume: true
+    pool:
+    - carrot-gold
+    - carrot-red
+  duster:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMiotełka'
+        lore:
+        - '&8✕ &fZamiata graczy dookoła'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1153
+    ability: PUSH
+    radius: 5
+    power: 1.7
+  egg-thrower:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lWyrzutnia Jajek'
+        lore:
+        - '&8✕ &fNieskończone jajka odrzucające graczy'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1154
+    ability: THROW
+    power: 1.4
+  skull-potion:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMikstura Czaszki'
+        lore:
+        - '&8✕ &fNiewidzialność i szybkość na 10s'
+        - '&8✕ &7Lewy lub prawy klik'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1155
+    ability: USE
+    effects:
+    - invisibility:10:1
+    - speed:10:2
+    consume: true
+    drink: true
+  game-coin:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lŻeton'
+        lore:
+        - '&8✕ &fAutomat: losowa maskotka'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1156
+    ability: LOOT
+    consume: true
+    pool:
+    - teddy-small
+    - teddy-medium
+    - kid-toy
+  coins:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMonety'
+        lore:
+        - '&8✕ &fWiększa nagroda'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1157
+    ability: LOOT
+    consume: true
+    pool:
+    - teddy-big
+    - teddy-lime
+    - teddy-purple
+    - teddy-red
+    - ticket-yellow
+  game-coin-pink:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lRóżowy Żeton'
+        lore:
+        - '&8✕ &fRóżowa nagroda'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1158
+    ability: LOOT
+    consume: true
+    pool:
+    - teddy-bear
+    - love-letter
+    - red-candy
+    - chocolate
+  ticket-pink:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lRóżowy Bilet'
+        lore:
+        - '&8✕ &fBilet: losowa mikstura'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1159
+    ability: LOOT
+    consume: true
+    pool:
+    - christmas-potion
+    - black-elixir
+    - skull-potion
+    - white-potion
+  ticket-yellow:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lŻółty Bilet'
+        lore:
+        - '&8✕ &fBilet: losowa broń'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1160
+    ability: LOOT
+    consume: true
+    pool:
+    - witch-sword
+    - red-shovel
+    - mole-hammer
+    - knights-rose
+  teddy-big:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDuży Miś'
+        lore:
+        - '&8✕ &fTrzymany w ręce: odporność'
+        - '&8✕ &7Działa w ręce lub drugiej ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1161
+    ability: HELD
+    effects:
+    - resistance:3:1
+  teddy-lime:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDuży Limonkowy Miś'
+        lore:
+        - '&8✕ &fTrzymany w ręce: skok'
+        - '&8✕ &7Działa w ręce lub drugiej ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1162
+    ability: HELD
+    effects:
+    - jump_boost:3:2
+  teddy-purple:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDuży Fioletowy Miś'
+        lore:
+        - '&8✕ &fTrzymany w ręce: szybkość'
+        - '&8✕ &7Działa w ręce lub drugiej ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1163
+    ability: HELD
+    effects:
+    - speed:3:1
+  teddy-red:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lDuży Czerwony Miś'
+        lore:
+        - '&8✕ &fTrzymany w ręce: siła'
+        - '&8✕ &7Działa w ręce lub drugiej ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1164
+    ability: HELD
+    effects:
+    - strength:3:1
+  teddy-medium:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lŚredni Miś'
+        lore:
+        - '&8✕ &fTrzymany w ręce: szczęście'
+        - '&8✕ &7Działa w ręce lub drugiej ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1165
+    ability: HELD
+    effects:
+    - luck:3:2
+  teddy-small:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMały Miś'
+        lore:
+        - '&8✕ &fPrzyciąga graczy do siebie'
+        - '&8✕ &7Kliknij prawym'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1166
+    ability: PULL
+    radius: 7
+  mole-hammer:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lMłotek na Krety'
+        lore:
+        - '&8✕ &f25% szans na ogłuszenie i odrzut'
+        - '&8✕ &7Uderz gracza'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1167
+    ability: MELEE
+    effects:
+    - slowness:3:3
+    - nausea:4:1
+    chance: 25
+    power: 1.2
+  white-potion:
+    item:
+      material: PAPER
+      item-meta:
+        display-name: '&6&lBiała Mikstura'
+        lore:
+        - '&8✕ &fLeczy z trucizn: regeneracja i ognioodporność'
+        - '&8✕ &7Lewy lub prawy klik'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1168
+    ability: USE
+    effects:
+    - regeneration:10:2
+    - fire_resistance:60:1
+    consume: true
+    drink: true
+  regeneration-totem:
+    item:
+      material: TOTEM_OF_UNDYING
+      item-meta:
+        display-name: '&6&lTotem Regeneracji'
+        lore:
+        - '&8✕ &fPo użyciu regeneracja II na 20s'
+        - '&8✕ &7Trzymaj w ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1004
+    ability: TOTEM
+    effects:
+    - regeneration:20:2
+    chance: 100
+  zombie-totem:
+    item:
+      material: TOTEM_OF_UNDYING
+      item-meta:
+        display-name: '&6&lTotem Zombie'
+        lore:
+        - '&8✕ &f50% szans na siłę II i głód na 15s'
+        - '&8✕ &7Trzymaj w ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1005
+    ability: TOTEM
+    effects:
+    - strength:15:2
+    - hunger:15:1
+    chance: 50
+  strength-totem:
+    item:
+      material: TOTEM_OF_UNDYING
+      item-meta:
+        display-name: '&6&lTotem Siły'
+        lore:
+        - '&8✕ &f50% szans na siłę II na 20s'
+        - '&8✕ &7Trzymaj w ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1006
+    ability: TOTEM
+    effects:
+    - strength:20:2
+    chance: 50
+  speed-totem:
+    item:
+      material: TOTEM_OF_UNDYING
+      item-meta:
+        display-name: '&6&lTotem Szybkości'
+        lore:
+        - '&8✕ &fPo użyciu szybkość III na 20s'
+        - '&8✕ &7Trzymaj w ręce'
+        - ''
+        - '&8✕ &7Przedmiot eventowy'
+    cmd: 1007
+    ability: TOTEM
+    effects:
+    - speed:20:3
+    chance: 100
+  gold-space-chestplate:
+    item:
+      material: CHAINMAIL_CHESTPLATE
+      item-meta:
+        display-name: '&#FF0000&lɢ&#FF2A00&lᴡ&#FF5500&lɪ&#FF7F00&lᴇ&#FFAA00&lᴢ&#FFD400&lᴅ&#FFFF00&lɴ&#AAFF00&lʏ &#00FF00&lɴ&#00AA55&lᴀ&#0055AA&lᴘ&#0000FF&lɪ&#1900D5&lᴇ&#3200AC&lʀ&#4B0082&lś&#63009D&lɴ&#7C00B8&lɪ&#9400D3&lᴋ'
+        lore:
+        - '&#3F58FF&l[&#3A61FC&l❤&#356BF9&l] &#2A7DF2&lO&#2586EF&lc&#2090EC&lh&#1A99E9&lr&#15A2E6&lo&#10ABE3&ln&#0BB5DF&la &#00C7D9&l44'
+        - ''
+        - '&8✕ &6Przedmiot jedyny w swoim rodzaju!'
+        - '&8✕ &7Posiada go &etylko jedna osoba &7na całym serwerze'
+        - '&8✕ &7oraz nie da się go &c&lzniszczyć &7w żaden sposób!'
+        - ''
+        - '&8☰ &eBonusy &7po założeniu:'
+        - '&8➥ &cSiła II'
+        - '&8➥ &bSzybkość I'
+        - '&8➥ &dSzanse na zablokowanie uderzenia'
+        enchantments:
+          PROTECTION_ENVIRONMENTAL: 44
+    cmd: 1002
+    ability: ARMOR
+    worn: star_gold
+  netherite-helmet-1:
+    item:
+      material: NETHERITE_HELMET
+      item-meta:
+        display-name: '&b&lGwiezdny Hełm &6&l✪1'
+        lore:
+        - '&8←—————«—————»—————→'
+        enchants:
+          protection: 5
+          unbreaking: 5
+    cmd: 1000
+    ability: ARMOR
+  netherite-helmet-2:
+    item:
+      material: NETHERITE_HELMET
+      item-meta:
+        display-name: '&b&lGwiezdny Hełm &6&l✪2'
+        lore:
+        - '&8←—————«—————»—————→'
+        enchants:
+          protection: 6
+          unbreaking: 6
+    cmd: 1001
+    ability: ARMOR
+    worn: netherite_og
+  netherite-chestplate-1:
+    item:
+      material: NETHERITE_CHESTPLATE
+      item-meta:
+        display-name: '&b&lGwiezdny Napierśnik &6&l✪1'
+        lore:
+        - '&8←—————«—————»—————→'
+        enchants:
+          protection: 5
+          unbreaking: 5
+    cmd: 1000
+    ability: ARMOR
+  netherite-chestplate-2:
+    item:
+      material: NETHERITE_CHESTPLATE
+      item-meta:
+        display-name: '&b&lGwiezdny Napierśnik &6&l✪2'
+        lore:
+        - '&8←—————«—————»—————→'
+        enchants:
+          protection: 6
+          unbreaking: 6
+    cmd: 1001
+    ability: ARMOR
+    worn: netherite_og
+  netherite-leggings-1:
+    item:
+      material: NETHERITE_LEGGINGS
+      item-meta:
+        display-name: '&b&lGwiezdne Spodnie &6&l✪1'
+        lore:
+        - '&8←—————«—————»—————→'
+        enchants:
+          protection: 5
+          unbreaking: 5
+    cmd: 1000
+    ability: ARMOR
+  netherite-leggings-2:
+    item:
+      material: NETHERITE_LEGGINGS
+      item-meta:
+        display-name: '&b&lGwiezdne Spodnie &6&l✪2'
+        lore:
+        - '&8←—————«—————»—————→'
+        enchants:
+          protection: 6
+          unbreaking: 6
+    cmd: 1001
+    ability: ARMOR
+    worn: netherite_og
+  netherite-boots-1:
+    item:
+      material: NETHERITE_BOOTS
+      item-meta:
+        display-name: '&b&lGwiezdne Buty &6&l✪1'
+        lore:
+        - '&8←—————«—————»—————→'
+        enchants:
+          protection: 5
+          unbreaking: 5
+    cmd: 1000
+    ability: ARMOR
+  netherite-boots-2:
+    item:
+      material: NETHERITE_BOOTS
+      item-meta:
+        display-name: '&b&lGwiezdne Buty &6&l✪2'
+        lore:
+        - '&8←—————«—————»—————→'
+        enchants:
+          protection: 6
+          unbreaking: 6
+    cmd: 1001
+    ability: ARMOR
+    worn: netherite_og

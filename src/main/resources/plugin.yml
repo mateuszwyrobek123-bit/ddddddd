@@ -1,0 +1,56 @@
+name: Galaxycode-og-minestar-items
+version: '1.1.0'
+main: pl.galaxycode.minestar.GalaxyPlugin
+api-version: '1.21'
+author: Galaxycode
+softdepend: [SkinsRestorer]
+commands:
+  galaxycode-minestar-og-items:
+    aliases: [ms-gui, g-ms-gui, ms, g-ms]
+    description: 'gui|reload|cooldowns|drop|resethearts'
+  galaxycode-minestar-wand:
+    aliases: [ms-wand, g-ms-wand]
+    description: 'Rozdzka zaznaczania'
+    permission: minestar.admin
+  galaxycode-minestar-create:
+    aliases: [ms-create, g-ms-create]
+    description: '<nazwa>'
+    permission: minestar.admin
+  galaxycode-minestar-delete:
+    aliases: [ms-delete, g-ms-delete]
+    description: '<nazwa>'
+    permission: minestar.admin
+  galaxycode-minestar-panel:
+    aliases: [ms-panel, g-ms-panel]
+    description: 'Panel regionow'
+    permission: minestar.admin
+  galaxycode-minestar-setspawn:
+    aliases: [gs-set-spawn, ms-setspawn, g-ms-setspawn]
+    description: 'Miejsce odrodzenia po smierci z czaszka'
+    permission: minestar.admin
+  galaxycode-minestar-spawn:
+    aliases: [ms-spawn, g-ms-spawn]
+    description: 'Teleport do miejsca odrodzenia czaszki'
+    permission: minestar.admin
+  galaxycode-give:
+    aliases: [ms-give, g-ms-give]
+    description: '<gracz|all|random> <item> [ilosc]'
+    permission: minestar.admin
+  galaxycode-minestar-effects:
+    aliases: [ms-effects, g-ms-effects, effects, ms-effect]
+    description: 'Aktywne eliksiry'
+  galaxycode-minestar-notices:
+    aliases: [ms-notices, g-ms-notices, notices]
+    description: 'Powiadomienia'
+  galaxycode-minestar-stattrack:
+    aliases: [ms-stattrack, g-ms-stattrack, stattrack]
+    description: 'Nadaj StatTrack'
+permissions:
+  minestar.admin:
+    description: 'Wszystkie komendy administratora'
+    default: op
+    children:
+      minestar.reload: true
+  minestar.reload:
+    description: 'Przeladowanie konfiguracji'
+    default: op
